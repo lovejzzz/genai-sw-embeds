@@ -1,9 +1,108 @@
 {
-  "updated": "2026-11-27T17:19:26.355121+00:00",
+  "updated": "2026-11-28T16:03:09.162337+00:00",
   "source_count": 6,
   "region_count": 3,
   "article_count": 50,
   "articles": [
+    {
+      "id": "c9b8316cd474",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Research",
+      "published": "2026-11-28T14:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200"
+    },
+    {
+      "id": "b1adee7af617",
+      "title": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
+      "description": "Meta claims its Muse assistant will make users’ lives easier, but business owners say AI is driving them to go analogueRestaurant owners are battling a horde of AI bots and returning to using the telephone instead of online booking as new virtual assistants launch in the UK – but sometimes even...",
+      "link": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Tools",
+      "published": "2026-11-28T08:00:34+00:00",
+      "image": "https://i.guim.co.uk/img/media/8bc6323ce50cd4f0f889dd06738199072098a24d/530_0_5223_4180/master/5223.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e666c023ca802b8b858e41f60b911c52"
+    },
+    {
+      "id": "af9ff1a76113",
+      "title": "Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst",
+      "description": "Tech billionaires are taking us for a ride. But new ‘poison pill’ software could help shield human-made creative output from hijacking Grand Theft Auto VI came out on the same day that Anthropic made its stock market debut. I keep thinking about that coincidence. As more than one tech writer has...",
+      "link": "https://www.theguardian.com/commentisfree/2026/nov/28/grand-theft-anthropic-gta-fightback-against-ai",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Industry",
+      "published": "2026-11-28T07:00:34+00:00",
+      "image": "https://i.guim.co.uk/img/media/2122b6767c4f00241ae28941d7083ad487bff8c5/329_0_2428_1942/master/2428.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=ab1288c737a9b18694a63d57dcc9bb33"
+    },
+    {
+      "id": "d6401459c217",
+      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+      "description": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agenciesAI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few months, leading experts believe.Scott...",
+      "link": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-11-28T05:00:30+00:00",
+      "image": "https://i.guim.co.uk/img/media/f08944d0a359b09c93c14ea8aeeac1ec4a540ba1/1397_0_5399_4320/master/5399.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=54747db8a6ca91f6cb37f58a5d2b359a"
+    },
+    {
+      "id": "0ff279a6ca67",
+      "title": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
+      "description": "Experts suggest AI companies may be sitting on ‘bombshell’ that could have severe consequences for secret informationLeading experts and the governor of the Bank of England have suggested that top AI companies might have something under their hat – a “bombshell” revelation about encryption....",
+      "link": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Research",
+      "published": "2026-11-28T05:00:30+00:00",
+      "image": "https://i.guim.co.uk/img/media/7b3c245cf23380f751f0177a251f8961f4cecd5a/0_0_2502_2003/master/2502.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=afa5dbcb980305efc42bbaaf06c95819"
+    },
+    {
+      "id": "c428cab52f38",
+      "title": "DeepSeek is China’s latest developer to worry about losing control of AI",
+      "description": "Chinese artificial intelligence start-up DeepSeek has commissioned a third-party evaluation to assess whether its flagship model, V4 Pro, could escape human control, making it the latest Chinese AI developer to signal its concerns with the growing risks surrounding the technology. The...",
+      "link": "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Research",
+      "published": "2026-11-28T02:00:11+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/27/7e590134-bc03-4ad1-b4d8-5c23f8db3f90_7f2d8f3b.jpg?itok=SS1YyPE-&v=1795772960"
+    },
+    {
+      "id": "d4213764cf5f",
+      "title": "Should AI really be a matter of national security?",
+      "description": "In 1810, France granted citizenship to William Cockerill, an English mechanic and engineer, for helping to turn what is today Belgium – beginning near Liege – into one of Europe’s first regions to industrialise after Britain. By today’s standards, Cockerill was engaged in industrial espionage...",
+      "link": "https://www.scmp.com/opinion/world-opinion/article/3375695/should-ai-really-be-matter-national-security",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Policy",
+      "published": "2026-11-28T01:30:07+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/25/16394e28-912c-46fd-9858-2549d3f34043_52d12b55.jpg?itok=PNVlU0T3&v=1795579237"
+    },
+    {
+      "id": "74942473e6b0",
+      "title": "Trump is destroying the rule of law in the US – to protect himself and the tech titans he worships as new gods | Jonathan Freedland",
+      "description": "To get Jensen Huang back at Nvidia, the president trampled on the justice system, national security and the trust America needs to do business in the global economyDon’t let the sex distract you. Or the lies or the boardroom intrigue or even the AI-generated bra, all of which could have come...",
+      "link": "https://www.theguardian.com/commentisfree/2026/nov/27/donald-trump-destroying-us-law-tech-titans-jensen-huang-nvidia",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-11-27T18:10:18+00:00",
+      "image": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/254_0_3291_2633/master/3291.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=967ef611bb30ece192470de422a42d3a"
+    },
+    {
+      "id": "221ee9bf4c51",
+      "title": "The Guardian view on AI and the Riemann hypothesis: a triumph of intelligence, a test of democracy | Editorial",
+      "description": "Machines are solving problems that have been beyond the reach of human ingenuity. Their growing power must not become the sole preserve of billionairesFor the average person, the news that AI has helped crack a problem that has defied mathematicians since 1859 might elicit momentary awe. What...",
+      "link": "https://www.theguardian.com/commentisfree/2026/nov/27/the-guardian-view-on-ai-and-the-riemann-hypothesis-a-triumph-of-intelligence-a-test-of-democracy",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Education",
+      "published": "2026-11-27T18:07:43+00:00",
+      "image": "https://i.guim.co.uk/img/media/bd8b97989478ecff9f2fcd62d27b70788c8ca338/1000_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=d65e92ad9db1c02cf98c1e0cfbd262c8"
+    },
     {
       "id": "6bb383d5fc3c",
       "title": "Why Goldman Sachs gives Unitree Robotics a sell rating and sees 48% downside",
@@ -214,17 +313,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/Jason_and_Lucia_17.117_b11r13mg5.jpg?resize=1200,675"
     },
     {
-      "id": "5d35413d9de9",
-      "title": "I’m an AI leader at a tech giant. Our industry has stopped taking safety seriously | Anonymous",
-      "description": "We’re developing the most powerful tech in history – but trust, safeguarding and privacy are being sidelined in favour of huge profitI’m a senior AI leader at one of the world’s biggest tech companies, and the products we put out into the world are increasingly being recklessly rushed, without...",
-      "link": "https://www.theguardian.com/commentisfree/2026/nov/26/ai-leader-tech-giant-trust-safeguarding-privacy-profit",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-11-26T14:06:10+00:00",
-      "image": "https://i.guim.co.uk/img/media/8cc6bbd0024f4ba8485616485bd55f9c34d98452/458_0_4167_3333/master/4167.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=017e2e1788767d4c160ed57310d8c804"
-    },
-    {
       "id": "7782fc3a7886",
       "title": "Alibaba founder Jack Ma visits T-Head chip unit as self-reliance gains urgency",
       "description": "Alibaba Group Holding co-founder Jack Ma made a rare appearance at the offices of the company’s chip unit T-Head on Thursday ahead of its highly anticipated initial public offering in Hong Kong. The billionaire, dressed casually in a grey jumper, posed for photos with employees at T-Head’s...",
@@ -245,28 +333,6 @@
       "category": "Policy",
       "published": "2026-11-26T13:00:14+00:00",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/26/b30a7c33-8eed-4069-8dd9-2c40fe523fd8_2d08b0b3.jpg?itok=YT8IaYOB&v=1795692696"
-    },
-    {
-      "id": "18c6e2ca0b9e",
-      "title": "Dozens of court cases in England and Wales affected by undisclosed AI use in 2026",
-      "description": "Exclusive: Investigation finds at least 25 cases affected by AI-generated witness statements, fictitious case law and nonexistent statutes Undisclosed AI use has affected more than two dozen court cases this year, prompting judges to complain about AI-generated witness statements, fictitious...",
-      "link": "https://www.theguardian.com/technology/2026/nov/26/dozens-of-court-cases-in-england-and-wales-affected-by-undisclosed-ai-use-in-2026",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-11-26T12:19:37+00:00",
-      "image": "https://i.guim.co.uk/img/media/18a0e7b9f66bc93973a6114fb4fac2215545e754/415_0_4167_3335/master/4167.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9ed745e4201500b4a32142b87296adf6"
-    },
-    {
-      "id": "247b5d1696ec",
-      "title": "Employers: do you have concerns about the rollout of Muse and other AI agents?",
-      "description": "Are you worried about staff connecting their digital assistants to work emails and databases? What steps are you taking to address this?Meta has rolled out its Muse AI assistant, which can be tasked with shopping, booking tickets and carrying out negotiations on a user’s behalf, across countries...",
-      "link": "https://www.theguardian.com/technology/2026/nov/26/employers-do-you-have-concerns-about-the-rollout-of-muse-and-other-ai-agents",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Tools",
-      "published": "2026-11-26T11:23:41+00:00",
-      "image": "https://i.guim.co.uk/img/media/24f8156f1c3ce3ecc74c4c1c10d376b740af751e/225_0_3166_2533/master/3166.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d26eedf94b364b48ac47f1fa37b25be5"
     },
     {
       "id": "6c8978dbb844",
@@ -322,39 +388,6 @@
       "category": "Research",
       "published": "2026-11-26T07:57:45+00:00",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/26/0ac66684-09e5-47d8-af10-b135675c4d1a_efeb4358.jpg?itok=el8IDiER&v=1795679498"
-    },
-    {
-      "id": "c0b70607ee81",
-      "title": "Elon Musk pledges to give two SpaceX shares to every child in the US",
-      "description": "The total value of the shares could reach almost $18bn and comes as tech companies debate how to share the spoils of the AI boomElon Musk, the world’s richest person, has pledged to give every child in the US two shares in SpaceX, the space ⁠and AI company he ​runs, worth a total of almost...",
-      "link": "https://www.theguardian.com/technology/2026/nov/26/elon-musk-pledges-to-give-two-spacex-shares-to-every-child-in-the-us",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-11-26T07:02:37+00:00",
-      "image": "https://i.guim.co.uk/img/media/6b1786336d92dd9924ed6029c54417bb3647a7e8/448_0_4604_3681/master/4604.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2ffd27c3386ac3237566a02659c8e900"
-    },
-    {
-      "id": "e5146c5dc6fc",
-      "title": "China pushes brain-computer interface breakthroughs as Neuralink advances towards market",
-      "description": "Chinese firms are racing to claim brain-computer interface (BCI) breakthroughs as Elon Musk’s Neuralink advances towards commercialisation, with Beijing seeking to leapfrog the US by setting standards and expanding real-world applications in what it sees as a strategic industry. Neuralink said...",
-      "link": "https://www.scmp.com/business/china-business/article/3375858/china-pushes-brain-computer-interface-breakthroughs-neuralink-advances-towards-market",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "category": "Research",
-      "published": "2026-11-26T07:00:11+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/26/81205e7e-9334-4423-96f1-09872c848795_e48a6620.jpg?itok=9dVMDJbA&v=1795667007"
-    },
-    {
-      "id": "bc21f83e0e5c",
-      "title": "Alibaba sells US$482 million in ZTO Express shares as AI focus sharpens",
-      "description": "Alibaba Group Holding has sharply reduced its stake in Chinese logistics giant ZTO Express, raising roughly US$482 million in its second major sell-off of the courier’s shares in two months. Alibaba and its three affiliates – Alibaba ZT Investment Limited, New Retail Strategic Opportunities...",
-      "link": "https://www.scmp.com/tech/big-tech/article/3375870/alibaba-sells-us482-million-zto-express-shares-ai-focus-sharpens",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "category": "Industry",
-      "published": "2026-11-26T05:04:00+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/26/2a758912-9996-4f2b-89d0-00d826fd1300_c4bce972.jpg?itok=Taj0jHCw&v=1795669438"
     },
     {
       "id": "584e3a5209df",
@@ -478,28 +511,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/Anita-Verma-Lallian-2.jpg?w=1024"
     },
     {
-      "id": "9c3d692e115c",
-      "title": "New York bans AI toys, including those using internet to talk to children",
-      "description": "The state attorney general says she would ‘not hesitate to enforce’ the five-year ban signed by Governor Kathy HochulThe New York governor, Kathy Hochul, signed legislation on Wednesday that places a five-year ban on the manufacture and sale of toys powered by AI chatbots, including talking...",
-      "link": "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-11-25T15:29:21+00:00",
-      "image": "https://i.guim.co.uk/img/media/c63cd1b6d68275d8461c1bc612aa99fff6a89fc6/344_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3e3c98370ea0441e4255f17e16b95c54"
-    },
-    {
-      "id": "7246cb4c242d",
-      "title": "Botty? AI helps resurrect voice of John Motson for football video game",
-      "description": "Late broadcaster’s family allows EA Sports to create digital version of ‘Motty’ to commentate on popular FC27First it was Val Kilmer, then Greta Garbo, but finally AI has resurrected a star the terraces can cheer for: John Motson, the BBC football pundit who died in February 2023, is coming back...",
-      "link": "https://www.theguardian.com/media/2026/nov/25/ai-helps-resurrect-voice-john-motson-football-video-game-fc27",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Tools",
-      "published": "2026-11-25T15:13:10+00:00",
-      "image": "https://i.guim.co.uk/img/media/d52e8fa78cedadca70c70f6e59bfcd90f9e39367/57_0_2250_1800/master/2250.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e61b8898cfa2fdd9d84e592e1e1fa317"
-    },
-    {
       "id": "c116bf0e141c",
       "title": "Amazon is reportedly in talks to end Muse AI shopping block",
       "description": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent recommends and the potential impact on the ecommerce...",
@@ -520,17 +531,6 @@
       "category": "Industry",
       "published": "2026-11-25T14:10:18+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
-    },
-    {
-      "id": "9fa6bf18d425",
-      "title": "Aidan didn’t expect a spoken-word component in his thesis - but universities hope it will help tackle AI",
-      "description": "Honours students are increasingly being asked to sit oral assessments – but at the University of Sydney it’s become a requirement for allGet our breaking news email, free app or daily news podcastWhen Aidan Elwig Pollock signed up for an honours program at the University of Sydney, he did not...",
-      "link": "https://www.theguardian.com/australia-news/2026/nov/25/australian-universities-tackle-ai-plagiarism-oral-assessment-honours-masters-phd",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Education",
-      "published": "2026-11-25T14:00:29+00:00",
-      "image": "https://i.guim.co.uk/img/media/908614cdd05b81d36b3667409a3239a6f801312e/0_0_6795_5439/master/6795.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e307eff04ee78b90986590c269d3006a"
     },
     {
       "id": "a40647099a55",
