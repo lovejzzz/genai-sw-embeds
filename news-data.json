@@ -1,9 +1,130 @@
 {
-  "updated": "2026-11-28T16:03:09.162337+00:00",
+  "updated": "2026-11-29T16:05:37.557616+00:00",
   "source_count": 6,
   "region_count": 3,
   "article_count": 50,
   "articles": [
+    {
+      "id": "7af08e6dfe5e",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "description": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Industry",
+      "published": "2026-11-29T15:36:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800"
+    },
+    {
+      "id": "ac6072eb1563",
+      "title": "This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
+      "description": "It seems inevitable that AI will force companies like Gund’s in St Louis to cut staff. But tech replaces jobs, not peopleThe Gund Company, a St Louis manufacturer that has gone more than 75 years without laying off an employee, according to a recent Wall Street Journal story. It’s a heartwarming...",
+      "link": "https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Industry",
+      "published": "2026-11-29T15:00:11+00:00",
+      "image": "https://i.guim.co.uk/img/media/80dd11e28337673104bc5481f8e526230637eb44/53_179_1294_1035/master/1294.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=41eba2cba340e429fcba71bf6194dbe3"
+    },
+    {
+      "id": "610d741114bb",
+      "title": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
+      "description": "The application clearly has good uses, but in truth it is being sold to protect us from the world AI itself createdI am not using AI to write this article. But without AI this article would not have been written. My AI agent, Muse, sent me an alert that the Guardian opinion desk had been in...",
+      "link": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Tools",
+      "published": "2026-11-29T13:00:11+00:00",
+      "image": "https://i.guim.co.uk/img/media/2db042e2d6173eb91cf36ec356a8098aa7d6359b/404_0_2156_1724/master/2156.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=3010f50f3d2a08ca03aaf961d51f6804"
+    },
+    {
+      "id": "5f85c8a66906",
+      "title": "Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap",
+      "description": "Fresh off a strong Hong Kong trading debut, mainland Chinese chip packaging specialist Xinde Semiconductor is betting that tightening US export controls and booming artificial intelligence hardware demand will help it close the technological gap with Taiwanese market leaders. Xinde’s shares...",
+      "link": "https://www.scmp.com/tech/tech-war/article/3376050/mainland-chinese-chip-packager-xinde-banks-us-curbs-ai-boom-narrow-taiwan-tech-gap",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Policy",
+      "published": "2026-11-29T13:00:11+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/27/a5f3e812-1681-4c2e-8b7d-f974b0749e47_272ab115.jpg?itok=TIy2swVg&v=1795771732"
+    },
+    {
+      "id": "6aff15a9598d",
+      "title": "China Telecom trains AI model on Huawei chips as US tightens export curbs",
+      "description": "China Telecom says its latest open-weight artificial intelligence model was trained entirely on Huawei Technologies’ Ascend chips, underscoring China’s accelerating efforts to rely on home-grown technology as Washington tightens access to advanced US chips. In a technical paper released by China...",
+      "link": "https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Research",
+      "published": "2026-11-29T12:58:29+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/c8d779e6-b945-46f5-8248-715a731f5a27_67f4a00d.jpg?itok=j-1FcMD7&v=1795957104"
+    },
+    {
+      "id": "e93b23fa6c99",
+      "title": "Who will reap the riches of the AI Gilded Age?",
+      "description": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gainsArtificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their windfall from the initial...",
+      "link": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Tools",
+      "published": "2026-11-29T11:00:07+00:00",
+      "image": "https://i.guim.co.uk/img/media/54b95db96a7e335fb27a599e69442a5c7588a445/467_0_4679_3742/master/4679.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=03fc6c858f0d473da6344c0e295ac5b8"
+    },
+    {
+      "id": "56901e7df088",
+      "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+      "description": "After feeling overwhelmed by AI’s power, leading professors say value in maths is more than simply finding solutions to problemsThe mood at the Royal Society meeting was anxious, to say the least. The gathering, a full house of more than 300 in-person and 700 online, was hastily convened to...",
+      "link": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-11-29T06:00:03+00:00",
+      "image": "https://i.guim.co.uk/img/media/0c22ffcb4fedc6fcc9a3c1433860db22fbadd1be/600_0_6046_4835/master/6046.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a01f9a5fc67514d8ddc642a8487cd2a7"
+    },
+    {
+      "id": "30f81aebf40e",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Tools",
+      "published": "2026-11-28T20:45:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
+    },
+    {
+      "id": "80f917625109",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "description": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move...",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge",
+      "region": "North America",
+      "category": "Tools",
+      "published": "2026-11-28T18:54:58+00:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "d6401459c217",
+      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+      "description": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few months, leading experts believe.Scott...",
+      "link": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-11-28T18:37:22+00:00",
+      "image": "https://i.guim.co.uk/img/media/f08944d0a359b09c93c14ea8aeeac1ec4a540ba1/1397_0_5399_4320/master/5399.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=54747db8a6ca91f6cb37f58a5d2b359a"
+    },
+    {
+      "id": "74233b70f040",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Policy",
+      "published": "2026-11-28T17:46:47+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024"
+    },
     {
       "id": "c9b8316cd474",
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
@@ -36,17 +157,6 @@
       "category": "Industry",
       "published": "2026-11-28T07:00:34+00:00",
       "image": "https://i.guim.co.uk/img/media/2122b6767c4f00241ae28941d7083ad487bff8c5/329_0_2428_1942/master/2428.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=ab1288c737a9b18694a63d57dcc9bb33"
-    },
-    {
-      "id": "d6401459c217",
-      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
-      "description": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agenciesAI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few months, leading experts believe.Scott...",
-      "link": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-11-28T05:00:30+00:00",
-      "image": "https://i.guim.co.uk/img/media/f08944d0a359b09c93c14ea8aeeac1ec4a540ba1/1397_0_5399_4320/master/5399.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=54747db8a6ca91f6cb37f58a5d2b359a"
     },
     {
       "id": "0ff279a6ca67",
@@ -170,17 +280,6 @@
       "image": "https://i.guim.co.uk/img/media/bce0280d37537d266d3ab1f3d051baf4a80e95d6/683_0_6827_5464/master/6827.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b9c16ebae355bbbb2c2e32c7abd05154"
     },
     {
-      "id": "52088fb1e12c",
-      "title": "Pizza history: AI agent’s cardless purchase is a first for UK",
-      "description": "Papa John’s order was made without sharing bank security details – tech that could revolutionise shoppingRetailers enter the unknown with AI shopping assistants on Black FridayAn order of Papa John’s margherita pizzas has become the first purchase in the UK to be made using an AI agent using...",
-      "link": "https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-11-27T09:53:11+00:00",
-      "image": "https://i.guim.co.uk/img/media/bf6bce003fbe74cd0f36f89414dd7b2fb6f3888f/996_0_5020_4016/master/5020.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6e41aab7f165bd34c72c23b2fdf8e018"
-    },
-    {
       "id": "f3fd5a1dfb2b",
       "title": "Meituan logs second straight quarterly profit as it fends off Alibaba, JD in instant retail",
       "description": "Chinese food-delivery giant Meituan reported a second consecutive profitable quarter on Friday, as the company navigates intensifying competition from Alibaba Group Holding and JD.com while seeking to sustain its earnings recovery. The Beijing-based firm’s adjusted net profit for the three...",
@@ -225,28 +324,6 @@
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/27/6bb8d5cc-66e4-4949-87c6-5f329e92b00e_e6d9cd00.jpg?itok=VGFnZNY6&v=1795767271"
     },
     {
-      "id": "e02e58b10000",
-      "title": "Natural England objected to a datacentre. Weeks later ministers threatened to abolish the agency",
-      "description": "Body urged Bristol city council to reject plan because of risk to nearby protected wildlife and habitats Natural England objected to the building of a large AI datacentre near Bristol weeks before the government threatened to abolish the independent environmental adviser.The nature adviser made...",
-      "link": "https://www.theguardian.com/environment/2026/nov/27/natural-england-objected-datacentre-ministers-abolish-bristol",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-11-27T07:00:57+00:00",
-      "image": "https://i.guim.co.uk/img/media/b5748b57a64addd2c5bb997a92af840adb787b60/1358_0_4536_3629/master/4536.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=61a9d49a0f37592a9150f488ee69bf78"
-    },
-    {
-      "id": "4b8ebd76e880",
-      "title": "‘If the bot gets it wrong, who’s liable?’ Retailers enter the unknown with AI shopping assistants on Black Friday",
-      "description": "Brands know use of agents such as Meta Muse is on the rise but are unlikely to hand them the keys to the shopHave you downloaded Meta’s AI assistant Muse or do you plan to?They promise to find the best Black Friday deals, source Christmas gifts and find the ingredients for a romantic dinner.This...",
-      "link": "https://www.theguardian.com/business/2026/nov/27/retailers-ai-shopping-assistants-black-friday-brands-meta-muse",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Tools",
-      "published": "2026-11-27T07:00:56+00:00",
-      "image": "https://i.guim.co.uk/img/media/bf333e3f6dd6c522cb53dcbc952b64553693c73d/0_0_3385_2708/master/3385.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1a3e4cc12509c8df74c1cc971762b2d0"
-    },
-    {
       "id": "56e876749c4a",
       "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
       "description": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
@@ -289,17 +366,6 @@
       "category": "Policy",
       "published": "2026-11-26T20:03:54+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/Taiwan-Nvidia.jpg?w=1024"
-    },
-    {
-      "id": "29a0c7a3b73b",
-      "title": "Can Elon Musk really put AI datacentres in space? - The Latest",
-      "description": "The Trump administration has approved Elon Musk’s plan to create datacentres in space. US federal regulators have authorised the launch of one million Starmind orbital satellites, which are built by Musk’s SpaceX, to process data in space. Supporters argue the project will be more...",
-      "link": "https://www.theguardian.com/news/video/2026/nov/26/can-elon-musk-really-put-ai-datacentres-in-space-the-latest",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Tools",
-      "published": "2026-11-26T18:34:17+00:00",
-      "image": "https://i.guim.co.uk/img/media/7da230064c1eaf9ac951b3f7766a1a4a840051b7/933_0_4663_3731/master/4663.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=08d90a74bbddee9aea167a5ffa7fefc8"
     },
     {
       "id": "7d838fd5da66",
@@ -366,28 +432,6 @@
       "category": "Policy",
       "published": "2026-11-26T09:54:40+00:00",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25557391/STK278_character_ai_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "2dddb5d55f18",
-      "title": "Huawei advances home-grown chip design ecosystem while eyeing global push to rival Nvidia",
-      "description": "Huawei Technologies and a local software partner claim to have made breakthroughs in domestic chip design tools built around the telecoms equipment giant’s Tau Scaling Law, marking the latest effort to cultivate a self-reliant semiconductor supply chain in China. Hangzhou-based Phlexing...",
-      "link": "https://www.scmp.com/tech/big-tech/article/3375902/huawei-advances-home-grown-chip-design-ecosystem-while-eyeing-global-push-rival-nvidia",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "category": "Policy",
-      "published": "2026-11-26T09:00:15+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/26/57207bb8-3db1-4af4-9585-235cac064260_1075bf2d.jpg?itok=rKh2F1nj&v=1795682501"
-    },
-    {
-      "id": "345c5251e7e8",
-      "title": "How US-China tech rivalry has been reset by Jensen Huang saga",
-      "description": "Laila Khawaja is research director at Gavekal Technologies, the financial services and analytics firm’s tech wing. Before her current role, she worked at Gavekal Fathom China from its founding in 2009, developing broad expertise in China’s corporate landscape. A graduate of Beijing Foreign...",
-      "link": "https://www.scmp.com/plus/tech/tech-war/article/3375892/how-us-china-tech-rivalry-has-been-reset-jensen-huang-saga",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "category": "Research",
-      "published": "2026-11-26T07:57:45+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/26/0ac66684-09e5-47d8-af10-b135675c4d1a_efeb4358.jpg?itok=el8IDiER&v=1795679498"
     },
     {
       "id": "584e3a5209df",
@@ -509,50 +553,6 @@
       "category": "Policy",
       "published": "2026-11-25T15:41:43+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/Anita-Verma-Lallian-2.jpg?w=1024"
-    },
-    {
-      "id": "c116bf0e141c",
-      "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-      "description": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent recommends and the potential impact on the ecommerce...",
-      "link": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-      "source": "The Verge",
-      "region": "North America",
-      "category": "Industry",
-      "published": "2026-11-25T14:12:33+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKB394_MUSE_AI_CVIRGINIA_D.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "2623f9c32599",
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "description": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-      "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Industry",
-      "published": "2026-11-25T14:10:18+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
-    },
-    {
-      "id": "a40647099a55",
-      "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-      "description": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances.",
-      "link": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Industry",
-      "published": "2026-11-25T13:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2249127237.jpg?resize=1200,800"
-    },
-    {
-      "id": "e55cb05f0055",
-      "title": "Has vibe coding made open source the new normal for synths?",
-      "description": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others have embraced the modding community. In the...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
-      "source": "The Verge",
-      "region": "North America",
-      "category": "Tools",
-      "published": "2026-11-25T13:00:00+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/vibe_coding_synths_.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     }
   ]
 }
