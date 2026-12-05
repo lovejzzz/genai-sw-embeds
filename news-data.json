@@ -1,9 +1,273 @@
 {
-  "updated": "2026-12-04T15:45:15.756900+00:00",
-  "source_count": 8,
+  "updated": "2026-12-05T16:13:02.262618+00:00",
+  "source_count": 7,
   "region_count": 3,
   "article_count": 50,
   "articles": [
+    {
+      "id": "1d2b6391254f",
+      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+      "description": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentresA rave in London or a packed-out working men’s club in Manchester may seem like an unusual setting to strategise around the existential threat of artificial intelligence, but for thousands...",
+      "link": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-05T15:20:27+00:00",
+      "image": "https://i.guim.co.uk/img/media/265d229aad9f1a5228e00bd3cd1bda624e4bf3d4/579_0_6693_5357/master/6693.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4bcea7c4cdfa3e2b34557d384eee9d52"
+    },
+    {
+      "id": "1c9bf469b60c",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "description": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on...",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge",
+      "region": "North America",
+      "category": "Industry",
+      "published": "2026-12-05T15:00:00+00:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "cd355f6fb0a9",
+      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+      "description": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agencyWhy has MI6 chief issued warnings about Russian AI cyber-attacks?The head of Britain’s foreign intelligence agency has warned of the “potentially catastrophic...",
+      "link": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-05T13:49:14+00:00",
+      "image": "https://i.guim.co.uk/img/media/dddb780d086f8ced458540dae4da4ea28cda19bb/2113_142_5278_4224/master/5278.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9b61d89fd8f5420b87d8ec1b58ab3626"
+    },
+    {
+      "id": "36b21d0fc094",
+      "title": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
+      "description": "AI is being used to drive mistrust and escalate conflict between UK, France and Russia amid war in Ukraine, says Blaise MetreweliMI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfareThe head of Britain’s overseas intelligence service has warned of AI being used to...",
+      "link": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-05T13:31:47+00:00",
+      "image": "https://i.guim.co.uk/img/media/2a536cd93e646a63169f1ef1f41ba20df06d5099/720_0_7200_5760/master/7200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b6cfbe74883a3a499816b0e0b13ac1ad"
+    },
+    {
+      "id": "5c7173265055",
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "description": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "source": "WIRED",
+      "region": "North America",
+      "category": "Industry",
+      "published": "2026-12-05T13:00:00+00:00",
+      "image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg"
+    },
+    {
+      "id": "c995a36221f8",
+      "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
+      "description": "That attractive and relatable nurse telling you about a must-have vitamin pill? She’s AI and I made her 20 minutes ago‘I often recommend this to my patients,” says Dr Emma, offering me a jar of expensive-looking dietary supplements and smiling. “If you’re struggling, this could help.” Dr Emma...",
+      "link": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-05T12:00:27+00:00",
+      "image": "https://i.guim.co.uk/img/media/766a38635d87607e2422280cd629ca23150f1752/4_327_1871_1496/master/1871.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8cf1cc21d3b6bb1f32813cfcfc278bba"
+    },
+    {
+      "id": "fbf936cec3e4",
+      "title": "Nvidia crisis deepens as ‘material weaknesses’ in financial controls emerge, delays filing",
+      "description": "Nvidia has delayed filing its quarterly report, known as Form 10-Q, after identifying “material weaknesses” in its internal controls over financial reporting, as a board investigation into chief executive Jensen Huang’s conduct also examines potential violations of US export controls. The...",
+      "link": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Policy",
+      "published": "2026-12-05T10:19:00+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/05/4f350efd-8391-40c6-929f-2bf5c45bf640_12ef4599.jpg?itok=oZGDkQHW&v=1796463996"
+    },
+    {
+      "id": "6904f232482a",
+      "title": "‘Harvest now, decrypt later’: understanding the hacking threat from AI, quantum computing",
+      "description": "Hackers may be sitting on a gold mine of stolen data they cannot yet read, and rapid advances in artificial intelligence could help them unlock it sooner than expected. The prospect of quantum computers breaking widely used encryption has long raised alarms over a cyberattack strategy known as...",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3376917/harvest-now-decrypt-later-understanding-hacking-threat-ai-quantum-computing",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Research",
+      "published": "2026-12-05T08:00:13+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/f5d622e7-91f4-4239-afa2-f3cbda28677c_e56d391f.jpg?itok=VQeYoM98&v=1796388802"
+    },
+    {
+      "id": "76fa94cb35b8",
+      "title": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
+      "description": "Extending the licence fee to streamers would only stoke public resentment – but the broadcaster is crucial to our national wellbeing, and we must say so“Slopaganda” is, according to the publishers of the Oxford English Dictionary, officially its word of 2026. If it doesn’t ring any bells, you’ll...",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Ethics",
+      "published": "2026-12-05T07:00:19+00:00",
+      "image": "https://i.guim.co.uk/img/media/d41022a6a5bb72a54e083563f9ed0e7f4bb8471f/169_0_2917_2333/master/2917.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=f232e0a6b22562d9bab0504574848ab3"
+    },
+    {
+      "id": "23159ded20f8",
+      "title": "EU battery passport rules raise costs, data security risks for Chinese makers: analysts",
+      "description": "Europe’s looming battery passport mandate could expose Chinese battery makers to data security risks and higher compliance costs, analysts say, adding pressure on an industry already grappling with overcapacity concerns. From February 18 next year, every individual battery in electric vehicles...",
+      "link": "https://www.scmp.com/business/china-evs/article/3376589/eu-battery-passport-rules-raise-costs-data-security-risks-chinese-makers-analysts",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Policy",
+      "published": "2026-12-05T07:00:08+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/02/e5b4a7fb-d9eb-4c5b-b3b0-661767611e6f_c92c2316.jpg?itok=9wVq_ar7&v=1796205006"
+    },
+    {
+      "id": "268610b97c12",
+      "title": "‘Extreme panic’ over ‘code red’ in crypto sector as assets lose US$200b on NSA warning",
+      "description": "Cryptocurrency firms are scrambling to upgrade their systems in what some called one of the sector’s biggest tests to date, as looming AI threats to encryption wiped US$200 billion off digital assets. Industry executives have rushed to allay investor concerns that recent artificial intelligence...",
+      "link": "https://www.scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Industry",
+      "published": "2026-12-05T06:00:13+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/4d34a008-cd3d-4f87-b944-9054eae7a524_235616d7.jpg?itok=TVTmMb1K&v=1796375241"
+    },
+    {
+      "id": "9a8680da7e54",
+      "title": "Grand Theft Auto VI’s lessons for Chinese gaming giants NetEase, Tencent",
+      "description": "This essay was published in the China Future Tech newsletter, a free weekly look at the SCMP’s in-depth coverage of EVs, AI, semiconductors, aerospace, robotics and biomedicine. Sign up for free here! A lot happened in tech this week. Famed investor Warren Buffett passed away. Jensen Huang,...",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Research",
+      "published": "2026-12-05T02:10:34+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/370cb600-2979-4f6d-adb2-2a13c37e75e0_bfbce581.jpg?itok=2Djj4YsW&v=1796375315"
+    },
+    {
+      "id": "7429871f5c21",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Industry",
+      "published": "2026-12-05T01:29:08+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796"
+    },
+    {
+      "id": "26f3872e979d",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Industry",
+      "published": "2026-12-05T00:14:47+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800"
+    },
+    {
+      "id": "ee8402394b7d",
+      "title": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
+      "description": "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional actionThe six biggest moments from Jensen Huang’s grilling in CongressA committee of US senators grilled the Nvidia CEO, Jensen Huang, for more than three hours on Thursday. He sits at...",
+      "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-04T22:13:48+00:00",
+      "image": "https://i.guim.co.uk/img/media/c50b1b4b0ecc6d088c1c7722e562781006b665aa/350_0_3540_2832/master/3540.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=593ee9e16d0d197d3b2a2f380f94faa5"
+    },
+    {
+      "id": "3cd53625d633",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "description": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Policy",
+      "published": "2026-12-04T22:07:35+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788"
+    },
+    {
+      "id": "03c3f1466a04",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Research",
+      "published": "2026-12-04T21:02:42+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800"
+    },
+    {
+      "id": "4016bf5dd5dc",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Tools",
+      "published": "2026-12-04T18:52:15+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200"
+    },
+    {
+      "id": "96a7cb6eade6",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "description": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day...",
+      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "source": "The Verge",
+      "region": "North America",
+      "category": "Policy",
+      "published": "2026-12-04T18:45:03+00:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "fc016afd94d4",
+      "title": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
+      "description": "Minister has persuaded Andy Burnham to engage with how the technology can reshape governmentKanishka Narayan had just landed back in the UK after an exhausting three-day conference in Silicon Valley last month when he read something that stopped him in his tracks.As he made his way from Heathrow...",
+      "link": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-04T18:12:21+00:00",
+      "image": "https://i.guim.co.uk/img/media/541b66888482d2ba7776b1e614fbfb69c39fe645/593_89_3552_2841/master/3552.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6664c00191dcc73f77e42dd90e5e4bc2"
+    },
+    {
+      "id": "f54284af470b",
+      "title": "AI and the power to transform society",
+      "description": "Phil Godsiff and Cathy Mulligan say solving the Riemann hypothesis and determining what constitutes a just society are fundamentally different endeavours. Plus letters from Lewis M Lewin and Charles WalkerYour editorial on artificial intelligence and the Riemann hypothesis (27 November) rightly...",
+      "link": "https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Tools",
+      "published": "2026-12-04T17:30:44+00:00",
+      "image": "https://i.guim.co.uk/img/media/43cd2c27bfe407c0fc63aad353b724a994d369a6/413_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8e0d4179d636e029f5baec885b876d45"
+    },
+    {
+      "id": "ef08c3907940",
+      "title": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
+      "description": "Issue rises to top of government agenda as King Charles calls for ‘real urgency’ at palace event with tech leadersGovernment officials are scrambling to update Andy Burnham’s 10-year plan to include more policy on artificial intelligence after a week in which the prime minister warned the world...",
+      "link": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-04T17:12:59+00:00",
+      "image": "https://i.guim.co.uk/img/media/0479c38bf4febcfb1e54381c0f744217fd1635e6/377_0_3776_3020/master/3776.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=966eef395d1a5fe6943aaa572626c6c3"
+    },
+    {
+      "id": "c963ec6244d6",
+      "title": "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland",
+      "description": "Clear rules protect society from nuclear risks, bad medicine and dangerous airlines. That AI receives less oversight is a perilous absurdityAs marketing strategies go, it’s certainly bold. This week, yet another tech boss decided the best way to sell his product was to make an already anxious...",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Industry",
+      "published": "2026-12-04T16:45:03+00:00",
+      "image": "https://i.guim.co.uk/img/media/860c93dd8990b1664b009a85f905582f6a677106/126_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=b38fa895a8aa9d8329fba04883eec189"
+    },
+    {
+      "id": "f234870e2047",
+      "title": "Expanding AI access for California’s public servants",
+      "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI Blog",
+      "region": "North America",
+      "category": "Tools",
+      "published": "2026-12-04T16:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&amp;h=900&amp;fit=fill"
+    },
     {
       "id": "3c6bedf81c9c",
       "title": "Martin Rowson on Trump and AI – cartoon",
@@ -18,24 +282,13 @@
     {
       "id": "26c411be0f00",
       "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
-      "description": "As protests against the technology grow around the globe, here are some of the options for curbing its developmentProtesters will lead a “March Against the Machines” in London on Saturday as concerns mount over the impact of powerful AI systems. It follows the technology’s lightning rod status...",
+      "description": "As protests against the technology grow around the globe, here are some of the options for curbing its developmentProtesters will lead a “march against the machines” in London on Saturday as concerns mount over the impact of powerful AI systems. AI is a contentious political issue and voters are...",
       "link": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
       "source": "The Guardian",
       "region": "Europe",
       "category": "Policy",
       "published": "2026-12-04T14:47:55+00:00",
       "image": "https://i.guim.co.uk/img/media/526c6b45bf7f68f5930e4bb0f153ca40f4291cd3/560_0_4822_3857/master/4822.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e9ff24ff8a7527327f8886106824d78a"
-    },
-    {
-      "id": "1f69bb527388",
-      "title": "King Charles warns ‘little time to lose’ to make AI safe at palace event",
-      "description": "King unveils 10 voluntary principles of responsible AI use at reception attended by Andy Burnham and tech leadersKing Charles has said “we have little time to lose” to make AI safe and called for a sense of “real, responsible urgency” as he encouraged industry leaders to take steps to ensure...",
-      "link": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Ethics",
-      "published": "2026-12-04T14:40:51+00:00",
-      "image": "https://i.guim.co.uk/img/media/0479c38bf4febcfb1e54381c0f744217fd1635e6/377_0_3776_3020/master/3776.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=966eef395d1a5fe6943aaa572626c6c3"
     },
     {
       "id": "339c26d2e9b9",
@@ -51,7 +304,7 @@
     {
       "id": "67535e8865b7",
       "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "description": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed...",
+      "description": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed...",
       "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
       "source": "The Verge",
       "region": "North America",
@@ -69,17 +322,6 @@
       "category": "Research",
       "published": "2026-12-04T13:30:16+00:00",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/5e8290c7-52c0-47b2-82a4-1524035dc11f_d17bc10d.jpg?itok=4FnFKKHb&v=1796391012"
-    },
-    {
-      "id": "3b76b10c629d",
-      "title": "What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
-      "description": "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional actionThe six biggest moments from Jensen Huang’s grilling in CongressA committee of US senators grilled Nvidia CEO Jensen Huang for more than three hours on Thursday. He sits at the...",
-      "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-04T13:15:27+00:00",
-      "image": "https://i.guim.co.uk/img/media/c50b1b4b0ecc6d088c1c7722e562781006b665aa/350_0_3540_2832/master/3540.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=593ee9e16d0d197d3b2a2f380f94faa5"
     },
     {
       "id": "54971ff92209",
@@ -106,7 +348,7 @@
     {
       "id": "d61a297e0f06",
       "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-      "description": "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPOBusiness live – latest updatesOpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market flotation and prompting a sell-off...",
+      "description": "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPOOpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker before a potential stock market flotation and prompting a sell-off of tech stocks.The company has...",
       "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
       "source": "The Guardian",
       "region": "Europe",
@@ -148,17 +390,6 @@
       "image": "https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/master/pass/112326-AI%20Math%20Error.jpg"
     },
     {
-      "id": "396b3521f209",
-      "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
-      "description": "Organisation says energy price shocks sparked by Iran war and possible stock market crash could cut global growthThe global economy is at growing risk of an AI-related stock market crash and the fallout from the war in the Middle East, the Organisation for Economic Co-operation and Development...",
-      "link": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Industry",
-      "published": "2026-12-04T10:00:42+00:00",
-      "image": "https://i.guim.co.uk/img/media/8ba5835b3449eac6318f0ec45c764e3d549602f2/540_0_4492_3592/master/4492.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d1ac06c55a148a58b960f1268324622c"
-    },
-    {
       "id": "b0e6b930952c",
       "title": "Confronting fears about AI in the classroom",
       "description": "eSchool News is counting down the most-read stories of 2026. Story #19, originally published here, focuses on how AI is ... Read more",
@@ -179,17 +410,6 @@
       "category": "Policy",
       "published": "2026-12-04T09:00:14+00:00",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/88dddc6f-03ba-4f67-9091-dc833c317306_28c8f5f1.jpg?itok=BE6VwRpi&v=1796373682"
-    },
-    {
-      "id": "aaabebd40d7a",
-      "title": "Trump seems more than willing to hand control to the Huang gang",
-      "description": "The president has no problem with the Nvidia CEO – just another unelected billionaire with control over our futureThere were several weighty reasons for Donald Trump to demand the reinstatement of Jensen Huang as CEO of Nvidia after he was found to be having an affair with a potential Chinese...",
-      "link": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Industry",
-      "published": "2026-12-04T07:00:37+00:00",
-      "image": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/253_0_3293_2633/master/3293.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d64975921afcbd1d973edcb260661dd1"
     },
     {
       "id": "0fb33ee99c02",
@@ -280,6 +500,17 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731"
     },
     {
+      "id": "34606e23820e",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI Blog",
+      "region": "North America",
+      "category": "Tools",
+      "published": "2026-12-04T00:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&amp;h=900&amp;fit=fill"
+    },
+    {
       "id": "1c426d43b77d",
       "title": "Silicon Valley, is this your king?",
       "description": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the...",
@@ -322,237 +553,6 @@
       "category": "Industry",
       "published": "2026-12-03T22:13:08+00:00",
       "image": "https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/master/pass/Model-Behavior-Jensen-Testifies-Business.jpg"
-    },
-    {
-      "id": "eeb15482058c",
-      "title": "Could AI be used to predict pregnancy complications?",
-      "description": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
-      "link": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-      "source": "MIT News",
-      "region": "North America",
-      "category": "Research",
-      "published": "2026-12-03T22:00:00+00:00",
-      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-jameel-clinic-pregnancy.jpg?itok=em8t5xOp"
-    },
-    {
-      "id": "5da2b0fc8ab1",
-      "title": "Seeing the future with enterprise AI",
-      "description": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
-      "link": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
-      "source": "MIT News",
-      "region": "North America",
-      "category": "Tools",
-      "published": "2026-12-03T21:35:00+00:00",
-      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-lids-Veeramachaneni.jpg?itok=mh5z4Hli"
-    },
-    {
-      "id": "c22ea43bc0a8",
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "description": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "source": "The Verge",
-      "region": "North America",
-      "category": "Ethics",
-      "published": "2026-12-03T20:22:46+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "8d9289d0ecf5",
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "description": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Industry",
-      "published": "2026-12-03T19:59:55+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/01/Screenshot-2025-01-06-at-10.13.37PM.png?resize=1200,588"
-    },
-    {
-      "id": "acb6cc195521",
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "description": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Policy",
-      "published": "2026-12-03T19:52:11+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756"
-    },
-    {
-      "id": "ffcf74028179",
-      "title": "Has AI cracked encryption? - The Latest",
-      "description": "Tech companies and governments are warning that AI breakthroughs could pose a serious threat to the encryption systems that protect sensitive information such as passwords, bank accounts and national intelligence. OpenAI, Anthropic and Google are among a coalition of major tech companies urging...",
-      "link": "https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-03T18:33:23+00:00",
-      "image": "https://i.guim.co.uk/img/media/feb55202ad76bc2a8266dfe3008a8212d042508d/1925_0_4375_3500/master/4375.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5a66ea02014b05990f8b8a35b8940974"
-    },
-    {
-      "id": "5605daf50c33",
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "description": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including...",
-      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "source": "The Verge",
-      "region": "North America",
-      "category": "Research",
-      "published": "2026-12-03T18:00:00+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "fbff60140df7",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "description": "Mid-conversation instruction and tool changes preview",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI Blog",
-      "region": "North America",
-      "category": "Tools",
-      "published": "2026-12-03T18:00:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "ee63e4b413e5",
-      "title": "‘No longer a drill’: has AI cracked encryption? – The Latest",
-      "description": "Tech companies and governments are warning that AI breakthroughs could pose a serious threat to the encryption systems that protect sensitive information such as passwords, bank accounts and national intelligence.OpenAI, Anthropic and Google are among a coalition of major tech companies urging...",
-      "link": "https://www.theguardian.com/news/audio/2026/dec/03/no-longer-a-drill-has-ai-cracked-encryption-the-latest",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-03T17:48:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/feb55202ad76bc2a8266dfe3008a8212d042508d/1925_0_4375_3500/master/4375.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5a66ea02014b05990f8b8a35b8940974"
-    },
-    {
-      "id": "b291d4cf6b07",
-      "title": "My AI shopping agent failed me on Black Friday",
-      "description": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and...",
-      "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "source": "The Verge",
-      "region": "North America",
-      "category": "Tools",
-      "published": "2026-12-03T17:42:52+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "329fd62ef987",
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "description": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-      "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Industry",
-      "published": "2026-12-03T17:36:34+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-7.25.15-AM-1.png?resize=1200,715"
-    },
-    {
-      "id": "a620f5638cdf",
-      "title": "LinkedIn still has a ton of AI posts",
-      "description": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-      "source": "The Verge",
-      "region": "North America",
-      "category": "Policy",
-      "published": "2026-12-03T17:30:05+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "0372017d4713",
-      "title": "The latest AI news we announced in November 2026",
-      "description": "iframe showing a hero asset moving through image cards depicting different AI news updates",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "source": "Google AI Blog",
-      "region": "North America",
-      "category": "Tools",
-      "published": "2026-12-03T17:00:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "ab8c9e63fb53",
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "description": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Policy",
-      "published": "2026-12-03T16:40:08+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024"
-    },
-    {
-      "id": "ca3e20307628",
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "description": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Industry",
-      "published": "2026-12-03T16:27:49+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Aikido-founders.jpg?resize=1200,800"
-    },
-    {
-      "id": "e60d89043cb3",
-      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-      "description": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and...",
-      "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-      "source": "The Verge",
-      "region": "North America",
-      "category": "Policy",
-      "published": "2026-12-03T16:24:27+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "5f67d5bda2e9",
-      "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
-      "description": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveriesA coalition of US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems as soon as possible, with one leading...",
-      "link": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-03T16:23:58+00:00",
-      "image": "https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/2862_238_3175_2538/master/3175.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b948e73518f870d255260ee007c294bd"
-    },
-    {
-      "id": "1d8cdaa2eb2f",
-      "title": "What are the concerns about encryption and what secrets are at stake?",
-      "description": "AI advances are said to be weakening protections for sensitive information. Here is what you need to knowUS tech companies and security agencies on both sides of the Atlantic have urged organisations to adopt stronger standards of encryption amid concerns that AI advances are weakening...",
-      "link": "https://www.theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-03T16:05:57+00:00",
-      "image": "https://i.guim.co.uk/img/media/2a6682c949a3c80adbbd33f86bab404e2efb6901/875_0_6250_5000/master/6250.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1501001f54e2d543da47364388260000"
-    },
-    {
-      "id": "01b7bcc50605",
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "description": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-      "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Industry",
-      "published": "2026-12-03T15:48:02+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-senate-banking-committee.png?resize=1200,672"
-    },
-    {
-      "id": "c794277db33f",
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "description": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-      "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Industry",
-      "published": "2026-12-03T15:17:42+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/sitesearch-dark.jpeg?resize=1200,777"
-    },
-    {
-      "id": "3cd273cc4400",
-      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "description": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000,...",
-      "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-      "source": "The Verge",
-      "region": "North America",
-      "category": "Policy",
-      "published": "2026-12-03T15:16:24+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     }
   ]
 }
