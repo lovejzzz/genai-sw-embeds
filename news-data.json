@@ -1,9 +1,174 @@
 {
-  "updated": "2026-12-12T00:18:46.717746+00:00",
-  "source_count": 10,
+  "updated": "2026-12-12T22:58:36.043995+00:00",
+  "source_count": 9,
   "region_count": 3,
   "article_count": 50,
   "articles": [
+    {
+      "id": "f4bfd92179e3",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "description": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Industry",
+      "published": "2026-12-12T20:50:56+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800"
+    },
+    {
+      "id": "375d5ed5835d",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "description": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge",
+      "region": "North America",
+      "category": "Research",
+      "published": "2026-12-12T19:13:02+00:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "ba424149f7f1",
+      "title": "The AI ‘race’ is pushing Australia into dangerous territory. We must slow down before it’s too late | Peter Lewis",
+      "description": "What if we have a better chance of harnessing the benefits of the technology by taking things a little slower? It’s time to hit the brakes2026 was the year the AI genie escaped the bottle; when swarms of code went rogue, making bizarre sacrificial pacts to find their way into the world. This...",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/13/australia-ai-race-dangerous-slow-down",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-12T19:00:44+00:00",
+      "image": "https://i.guim.co.uk/img/media/1793d6c76a2c2d87aba613ac60918a80eb4bd3bb/596_0_5955_4764/master/5955.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=513ca1a9600a11d2185a804acb52c6a0"
+    },
+    {
+      "id": "67ca29d000f4",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "description": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Policy",
+      "published": "2026-12-12T18:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861"
+    },
+    {
+      "id": "8b24106ce532",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "description": "OpenAI reportedly missed most of its revenue targets in November.",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Industry",
+      "published": "2026-12-12T17:27:55+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024"
+    },
+    {
+      "id": "089aefbb8d31",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "description": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or...",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge",
+      "region": "North America",
+      "category": "Research",
+      "published": "2026-12-12T17:24:57+00:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "7a15c9b0eece",
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "description": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "source": "WIRED",
+      "region": "North America",
+      "category": "Industry",
+      "published": "2026-12-12T13:00:00+00:00",
+      "image": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg"
+    },
+    {
+      "id": "57e8ffc91d6a",
+      "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+      "description": "Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain elusiveNvidia’s CEO Jensen Huang sat with lawmakers once again this week to face questions on the global espionage scandal sparked by his affair with an alleged Chinese spy and his company’s...",
+      "link": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-12T12:00:35+00:00",
+      "image": "https://i.guim.co.uk/img/media/603d729143d79bae0c428604347a01a6c3a3f419/514_0_4773_3819/master/4773.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ae41e4337e93ea770ff45cdc18346585"
+    },
+    {
+      "id": "4bed586e0bff",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "description": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "source": "The Verge",
+      "region": "North America",
+      "category": "Tools",
+      "published": "2026-12-12T12:00:00+00:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&#038;strip=all&#038;crop=0,0,92.466247558594,94.906056078174"
+    },
+    {
+      "id": "ed28d8a6deab",
+      "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+      "description": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromisedA spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks.The development comes hours after Ryanair said private...",
+      "link": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Tools",
+      "published": "2026-12-12T11:22:22+00:00",
+      "image": "https://i.guim.co.uk/img/media/9f3c8916439dab776da1fa9b46d95e6591956c47/346_0_2886_2309/master/2886.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=76c63025f6289d6e82c1ae3ddc41b9af"
+    },
+    {
+      "id": "e78dc61824a3",
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "description": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "source": "WIRED",
+      "region": "North America",
+      "category": "Tools",
+      "published": "2026-12-12T10:30:00+00:00",
+      "image": "https://media.wired.com/photos/6b19aade10ed784e464d09ef/master/pass/WhatsApp%20estafa%20alerta%202306019851.jpg"
+    },
+    {
+      "id": "3a735d76a20f",
+      "title": "Ant Group to boost frontier AI investments in Hong Kong as city hosts robotics challenge",
+      "description": "Ant Group chairman Eric Jing has pledged to step up strategic investments in Hong Kong’s frontier artificial intelligence sector, as the company co-hosted a high-stakes outdoor robotics competition in the city to signal its commitment to the technology. Speaking at the final of ATEC2026, a...",
+      "link": "https://www.scmp.com/tech/big-tech/article/3377834/ant-group-boost-frontier-ai-investments-hong-kong-city-hosts-robotics-challenge",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Research",
+      "published": "2026-12-12T09:22:23+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/f033a5eb-e879-445f-b330-68b7400c802f_b1483d54.jpg?itok=L7XB1SXh&v=1797067332"
+    },
+    {
+      "id": "61373940ecd7",
+      "title": "Banks need a post-quantum, post-AI upgrade – starting now",
+      "description": "Every time someone in Hong Kong splits a bill by the Faster Payment System (FPS) or logs into a banking app, encryption keeps the transaction safe. The FPS alone has more than 22 million registrations in a city of about 7.5 million people and handles about HK$16 billion (US$2 billion) a day. In...",
+      "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3377234/banks-need-post-quantum-post-ai-upgrade-starting-now",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Policy",
+      "published": "2026-12-12T08:30:07+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/d71404db-dc49-4728-95cf-f92dd09f6859_72b87c2f.jpg?itok=mNXj_N9H&v=1796790459"
+    },
+    {
+      "id": "e81033ae9015",
+      "title": "Huawei projects tenfold surge in Ascend AI chip shipments despite US export controls",
+      "description": "Huawei Technologies expects shipments of its Ascend artificial intelligence chips to grow tenfold over the next five years after surpassing 1 million units in 2026, underscoring the critical role it plays in China’s push for tech self-sufficiency. The Shenzhen-based tech giant is also on track...",
+      "link": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Industry",
+      "published": "2026-12-12T07:19:18+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/430d3403-d900-4a14-adb8-1e219d62d816_facb1032.jpg?itok=n9rQo78P&v=1797059946"
+    },
+    {
+      "id": "c2b7aeff368a",
+      "title": "As global AI fears reach fever pitch, China races to recruit safety engineers",
+      "description": "China’s AI talent war is opening a new front: the race to hire researchers who can make advanced systems safer as well as more capable. Tech giant ByteDance is offering annual base salaries of up to US$588,000 for AI safety researchers in San Jose, California – 22.5 per cent higher than the...",
+      "link": "https://www.scmp.com/tech/big-tech/article/3377813/global-ai-fears-reach-fever-pitch-china-races-recruit-safety-engineers",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Research",
+      "published": "2026-12-12T06:00:13+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/84e16990-ca5b-4ec8-9f29-f12247c70a84_3c4c9098.jpg?itok=qWf2KS_n&v=1797045831"
+    },
     {
       "id": "e9dd9fdd6876",
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -379,17 +544,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "id": "ad389451676d",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "description": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to...",
-      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source": "The Verge",
-      "region": "North America",
-      "category": "Policy",
-      "published": "2026-12-10T21:28:16+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
       "id": "8a3019acee60",
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
       "description": "The embattled Nvidia CEO testified in Congress for the third time this month.",
@@ -399,160 +553,6 @@
       "category": "Policy",
       "published": "2026-12-10T21:20:03+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024"
-    },
-    {
-      "id": "79d2acf6176b",
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "description": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Industry",
-      "published": "2026-12-10T21:14:59+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024"
-    },
-    {
-      "id": "7f76e828ff49",
-      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-      "description": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-      "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "source": "WIRED",
-      "region": "North America",
-      "category": "Policy",
-      "published": "2026-12-10T20:31:32+00:00",
-      "image": "https://media.wired.com/photos/6b1afaaa0f41584849e929df/master/pass/GettyImages-2309233877.jpg"
-    },
-    {
-      "id": "f50bfca370c4",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "description": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google....",
-      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "source": "The Verge",
-      "region": "North America",
-      "category": "Tools",
-      "published": "2026-12-10T19:29:32+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "75c6bccddc5c",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "description": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Tools",
-      "published": "2026-12-10T18:49:39+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/07/google-chrome-logo-hand.jpg?resize=1200,800"
-    },
-    {
-      "id": "577f652fadcf",
-      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-      "description": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
-      "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-      "source": "WIRED",
-      "region": "North America",
-      "category": "Research",
-      "published": "2026-12-10T18:38:50+00:00",
-      "image": "https://media.wired.com/photos/6b18a4fd53fd3609eff7b6a9/master/pass/Neuralese-Isnt-Scary-Business.jpg"
-    },
-    {
-      "id": "93c4517e357c",
-      "title": "Cryptography for normies",
-      "description": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation,...",
-      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "source": "The Verge",
-      "region": "North America",
-      "category": "Policy",
-      "published": "2026-12-10T17:37:01+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_C.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "0ed31cf66ded",
-      "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
-      "description": "The magazine says the Anthropic founder has played a ‘historic’ role in artificial intelligence developmentTime magazine has named Anthropic CEO and founder Dario Amodei its “Person of the Year”, citing his “historic” role in artificial intelligence development.“For pioneering a new form of...",
-      "link": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Industry",
-      "published": "2026-12-10T17:32:13+00:00",
-      "image": "https://i.guim.co.uk/img/media/746a59a410d2a1dc17654ed41220244c61f00c66/0_43_903_722/master/903.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3445e948b50110da1249580959352135"
-    },
-    {
-      "id": "cc75cd03af19",
-      "title": "Accurate, robust transcription for real-world audio",
-      "description": "",
-      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "source": "Google DeepMind",
-      "region": "Europe",
-      "category": "Research",
-      "published": "2026-12-10T17:06:40+00:00",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
-    },
-    {
-      "id": "27b843363d5f",
-      "title": "New updates to SynthID Detector",
-      "description": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "source": "Google AI Blog",
-      "region": "North America",
-      "category": "Tools",
-      "published": "2026-12-10T17:00:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "6820df8c0196",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "description": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "source": "Google AI Blog",
-      "region": "North America",
-      "category": "Research",
-      "published": "2026-12-10T17:00:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "8ca10f79dd3d",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "description": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "source": "Google AI Blog",
-      "region": "North America",
-      "category": "Research",
-      "published": "2026-12-10T17:00:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "acf381d8d882",
-      "title": "Jimmy Kimmel on Trump’s failure to curb interest rates: ‘The art of the deal strikes again’",
-      "description": "Late-night host discussed the Federal Reserve, reports of missing Epstein files pages and the existential threat of AIOn his late-night show this week, Jimmy Kimmel discussed Donald Trump’s demands that the Federal Reserve lower interest rates and the threat of AI to humanity. Continue reading...",
-      "link": "https://www.theguardian.com/culture/2026/dec/10/jimmy-kimmel-trump-fed-interest-rates",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-10T16:45:52+00:00",
-      "image": "https://i.guim.co.uk/img/media/168f9d533a68d857b721527222a80422e591ea2e/405_0_2005_1604/master/2005.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=accddc40b548a10f6b65035efd444a32"
-    },
-    {
-      "id": "3c2cdf99e25a",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "description": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Tools",
-      "published": "2026-12-10T16:39:55+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767"
-    },
-    {
-      "id": "f58761a4dc92",
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "description": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-      "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Tools",
-      "published": "2026-12-10T16:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?resize=1200,675"
     }
   ]
 }
