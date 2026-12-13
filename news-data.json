@@ -1,9 +1,141 @@
 {
-  "updated": "2026-12-12T22:58:36.043995+00:00",
-  "source_count": 9,
+  "updated": "2026-12-13T22:42:49.341760+00:00",
+  "source_count": 8,
   "region_count": 3,
   "article_count": 50,
   "articles": [
+    {
+      "id": "cc783b905d74",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "description": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Tools",
+      "published": "2026-12-13T21:51:05+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024"
+    },
+    {
+      "id": "c007deb2d427",
+      "title": "Claude users’ biggest request is AI safety",
+      "description": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Policy",
+      "published": "2026-12-13T19:33:17+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
+    },
+    {
+      "id": "8731f7b78932",
+      "title": "Jason White on the irresistible lure of AI – cartoon",
+      "description": "Continue reading...",
+      "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/13/jason-white-irresistible-lure-ai-cartoon",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-13T18:20:47+00:00",
+      "image": "https://i.guim.co.uk/img/media/fc02b2f2d7b8b2ec0c2fa295c69adc09046c898a/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=049b19662b6b2a4b7d39f0a52505da24"
+    },
+    {
+      "id": "6ef7b77a086f",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "description": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Industry",
+      "published": "2026-12-13T16:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800"
+    },
+    {
+      "id": "bcb09fcaf7e6",
+      "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
+      "description": "Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuckThis July, emergency responders rescued a hiker off Carson Peak after he had fallen 25 ft down the slope, breaking half of his ribs. A month later, a search and rescue team helped...",
+      "link": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Education",
+      "published": "2026-12-13T15:00:07+00:00",
+      "image": "https://i.guim.co.uk/img/media/53b4adc55447df568921879bf9a45d5d7d8861b7/0_0_2359_1888/master/2359.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d2ce64748752b0d136d76094294c878f"
+    },
+    {
+      "id": "1697627dbab9",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "description": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Research",
+      "published": "2026-12-13T15:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2018/11/GettyImages-168343647.jpeg?resize=1200,900"
+    },
+    {
+      "id": "a4b4c528b892",
+      "title": "‘It’s jingoistic butt rock’: why has this AI slop Viking video won over the internet?",
+      "description": "Racking up millions of views, the schmaltzy One Day, Little Viking recreates Norse stereotypes in order to celebrate a ‘hypermasculine’ white identitySusan Sontag once wrote that “real art has the capacity to make us nervous.” By that definition, One Day, Little Viking may be the definitive work...",
+      "link": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-13T13:00:06+00:00",
+      "image": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d26678901c8602757afc8b30666adc5e"
+    },
+    {
+      "id": "f282be4c8fb8",
+      "title": "Was the Industrial Revolution good for ordinary people? It depends",
+      "description": "The BBC recently held a panel debate on the promise and perils of artificial intelligence. Referring to the history of Western technologies, panellist and academic Louisa Munch caused an online stir by saying, “They were saying before about how these technological advancements improve living...",
+      "link": "https://www.scmp.com/opinion/world-opinion/article/3377696/was-industrial-revolution-good-ordinary-people-it-depends",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Education",
+      "published": "2026-12-13T12:30:06+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/d419e4df-a009-4265-874b-2138c5ff9850_8c0e5ffe.jpg?itok=i1BfHedE&v=1796974321"
+    },
+    {
+      "id": "51d23d0fc434",
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "description": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "source": "WIRED",
+      "region": "North America",
+      "category": "Research",
+      "published": "2026-12-13T11:30:00+00:00",
+      "image": "https://media.wired.com/clips/6b1bfdf0faf9889495c55e3f/master/pass/nano-banana____live-text-editing__silver-soda-can-text-3840x2160%20(1).mp4"
+    },
+    {
+      "id": "b143285e4e07",
+      "title": "Can’t beat the retry tax: the real economics of cheap Chinese AI video generators",
+      "description": "If the headline prices of Chinese artificial intelligence-powered video generators are to be believed, creating highly realistic AI videos costs just a few cents per second. But are they to be believed? No, according to many users and analysts, who said the cost of generating usable content for...",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3377792/cant-beat-retry-tax-real-economics-cheap-chinese-ai-video-generators",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Industry",
+      "published": "2026-12-13T06:00:09+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/31181029-be72-4c9d-b2be-32090b200c71_2c702aa8.jpg?itok=yBjGc9iC&v=1796995689"
+    },
+    {
+      "id": "71fa348f720a",
+      "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
+      "description": "Prime minister lands in Miami for the G20 hosted by US president Donald Trump across two of his Florida propertiesAnthony Albanese will tell tech chiefs their companies must “be a solution, not an accelerant” to the global wave of cyber-attacks, as the prime minister heads to the G20 leaders’...",
+      "link": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-13T03:46:04+00:00",
+      "image": "https://i.guim.co.uk/img/media/49f20f385b96657653a6e56c9f3cac85e9e2b8e8/173_0_6495_5196/master/6495.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=83f81b2add431ddefae6720489aaee2e"
+    },
+    {
+      "id": "f3b4e9502f4b",
+      "title": "Amid slow sales, Chinese carmakers steer around price-war scrutiny with aggressive perks",
+      "description": "Chinese carmakers, under pressure to meet their full-year sales targets, are doubling down on promotional packages, raising the prospect of a new round of discount wars in an already sluggish market. Major automotive companies from Tesla to Leapmotor were offering interest-free loans, insurance...",
+      "link": "https://www.scmp.com/business/china-business/article/3377258/amid-slow-sales-chinese-carmakers-steer-around-price-war-scrutiny-aggressive-perks",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Tools",
+      "published": "2026-12-13T03:00:09+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/c33ea1f8-6f73-4093-b132-67bd63d831bc_4ef33094.jpg?itok=vEVWJFTs&v=1796716245"
+    },
     {
       "id": "f4bfd92179e3",
       "title": "Google may have paused its work with data labeling startup Mercor",
@@ -29,7 +161,7 @@
     {
       "id": "ba424149f7f1",
       "title": "The AI ‘race’ is pushing Australia into dangerous territory. We must slow down before it’s too late | Peter Lewis",
-      "description": "What if we have a better chance of harnessing the benefits of the technology by taking things a little slower? It’s time to hit the brakes2026 was the year the AI genie escaped the bottle; when swarms of code went rogue, making bizarre sacrificial pacts to find their way into the world. This...",
+      "description": "What if we have a better chance of harnessing the benefits of the technology by taking things a little easier? It’s time to hit the brakes2026 was the year the AI genie escaped the bottle; when swarms of code went rogue, making bizarre sacrificial pacts to find their way into the world. This...",
       "link": "https://www.theguardian.com/commentisfree/2026/dec/13/australia-ai-race-dangerous-slow-down",
       "source": "The Guardian",
       "region": "Europe",
@@ -421,138 +553,6 @@
       "category": "Industry",
       "published": "2026-12-11T08:00:10+00:00",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/b86b7989-052c-4112-9f8a-92791350b13e_0cc424c4.jpg?itok=skisePZP&v=1796970840"
-    },
-    {
-      "id": "732332b8cec4",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "description": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Tools",
-      "published": "2026-12-11T07:41:20+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/04/whatsapp-logo-notification-badge.jpg?resize=1200,800"
-    },
-    {
-      "id": "09e1da38f79d",
-      "title": "It’s hackageddon! Have a merry hackmas everyone (unless the supermarkets run out of food) | First Dog on the Moon",
-      "description": "Seriously though how bad is it really? Sign up here to get an email whenever First Dog cartoons are publishedGet all your needs met at the First Dog shop if what you need is First Dog merchandise and prints Continue reading...",
-      "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/11/its-hackageddon-have-a-merry-hackmas-everyone-unless-the-supermarkets-run-out-of-food",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Research",
-      "published": "2026-12-11T05:50:33+00:00",
-      "image": "https://i.guim.co.uk/img/media/1314c728fdf45aa9d3708c2b95c28eb94be84929/0_75_748_598/master/748.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=465a0a16d6b1ebba6dc8d3eeb6a41b03"
-    },
-    {
-      "id": "e5e7711bc766",
-      "title": "Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China",
-      "description": "Nvidia will effectively lease out, rather than sell, its next-generation Vera Rubin AI systems supplied to regional cloud providers in a new bid to stop advanced chips from being diverted to China, according to remarks CEO Jensen Huang prepared for a classified congressional hearing in...",
-      "link": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "category": "Policy",
-      "published": "2026-12-11T05:10:11+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/20976388-ddb1-43a6-8076-1e5229a59a33_a48749ae.jpg?itok=xEkwAkHF&v=1796965804"
-    },
-    {
-      "id": "67fb7b6a9b0a",
-      "title": "Can sodium-ion batteries recharge CATL? First storage deliveries begin",
-      "description": "Contemporary Amperex Technology Ltd (CATL) has begun delivering sodium-ion battery-based energy storage systems, pressing ahead with a new business line as it faces growing challenges to its dominance in lithium-ion cells. CATL had completed the first global shipment of its sodium-ion energy...",
-      "link": "https://www.scmp.com/business/china-evs/article/3377672/can-sodium-ion-batteries-recharge-catl-first-storage-deliveries-begin",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "category": "Industry",
-      "published": "2026-12-11T05:00:06+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/6d10e3c2-0d32-4f52-8001-a5a3e75c820b_2526f401.jpg?itok=JOXRAU0P&v=1796958244"
-    },
-    {
-      "id": "e1a7a9068581",
-      "title": "Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters",
-      "description": "Hong Kong stocks fell to a two-week low on Friday, taking cues from a sell-off in the US market, as doubts over the sustainability of AI infrastructure buildouts intensified and expectations grew that the US Federal Reserve would continue raising interest rates to curb inflation. The Hang Seng...",
-      "link": "https://www.scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "category": "Industry",
-      "published": "2026-12-11T02:09:09+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/dae2c1c7-ba12-4f82-9b33-aceb2ecfc066_abb43ba8.jpg?itok=_aRMMdPA&v=1796954937"
-    },
-    {
-      "id": "00e021170197",
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "description": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Industry",
-      "published": "2026-12-11T00:55:42+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448"
-    },
-    {
-      "id": "e66eab07ed79",
-      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-      "description": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-      "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-      "source": "WIRED",
-      "region": "North America",
-      "category": "Tools",
-      "published": "2026-12-11T00:00:13+00:00",
-      "image": "https://media.wired.com/photos/6b1afbc68bedcbea2e92c96b/master/pass/Model-Behavior-What-People-Get-Wrong-About-Jensen-Scandal-Business.jpg"
-    },
-    {
-      "id": "d0bb5556a9ab",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI Blog",
-      "region": "North America",
-      "category": "Research",
-      "published": "2026-12-11T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&amp;h=900&amp;fit=fill"
-    },
-    {
-      "id": "0c3f39885710",
-      "title": "AI Can Explain the Framework. What Can Your PD Provider Add?",
-      "description": "Artificial intelligence should raise the bar for professional development, not replace it.",
-      "link": "https://www.edsurge.com/news/ai-can-explain-the-framework-what-can-your-pd-provider-add",
-      "source": "EdSurge",
-      "region": "North America",
-      "category": "Education",
-      "published": "2026-12-11T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/eflsecw4kznd/6JkQd6zNKODpdlEy25MY3r/ef81fe47aad6a78cae486fe4d8f78e17/shutterstock_2380531863.jpg?w=1200"
-    },
-    {
-      "id": "baa0ff261db7",
-      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-      "description": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
-      "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-      "source": "WIRED",
-      "region": "North America",
-      "category": "Policy",
-      "published": "2026-12-10T23:21:20+00:00",
-      "image": "https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/pass/GettyImages-2307472245.jpg"
-    },
-    {
-      "id": "1df292823b0e",
-      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "description": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported...",
-      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source": "The Verge",
-      "region": "North America",
-      "category": "Tools",
-      "published": "2026-12-10T21:59:56+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "8a3019acee60",
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "description": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Policy",
-      "published": "2026-12-10T21:20:03+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024"
     }
   ]
 }
