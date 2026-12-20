@@ -1,9 +1,196 @@
 {
-  "updated": "2026-12-19T13:00:28.168656+00:00",
+  "updated": "2026-12-20T13:07:32.264611+00:00",
   "source_count": 8,
   "region_count": 3,
   "article_count": 50,
   "articles": [
+    {
+      "id": "d2fc8716e97d",
+      "title": "The people versus the tech bros: reporting on a year of shifting power",
+      "description": "It has been a whirlwind year to cover the tech industry. But it has also been a reminder that people have more power than they realiseWeek after week this year, a group of tech billionaires from California have found new reasons to insist that the end of humanity is approaching.It can be hard...",
+      "link": "https://www.theguardian.com/membership/2026/dec/20/the-people-versus-the-tech-bros-reporting-on-a-year-of-shifting-power",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-20T13:00:07+00:00",
+      "image": "https://i.guim.co.uk/img/media/265d229aad9f1a5228e00bd3cd1bda624e4bf3d4/579_0_6693_5357/master/6693.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=0c5beec4b660421c8be2278bdc7bb644"
+    },
+    {
+      "id": "38a5534aaa30",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "description": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "region": "North America",
+      "category": "Tools",
+      "published": "2026-12-20T11:59:15+00:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "a0b4c621fb18",
+      "title": "Chinese robot vacuum maker Dreame faces financial scrutiny amid reports of CES withdrawal",
+      "description": "Chinese robot vacuum maker Dreame Technology is facing scrutiny over financial difficulties amid reports of its withdrawal from CES, just over a year after the rapidly-expanding firm made headlines with its ambitious push into smartphones and cars. The Suzhou-based company is said to have...",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3378760/chinese-robot-vacuum-maker-dreame-faces-financial-scrutiny-amid-reports-ces-withdrawal",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Tools",
+      "published": "2026-12-20T11:04:24+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/6319440c-e20a-4772-8711-c8a8225cb495_faad9f67.jpg?itok=E5Z7rSm2&v=1797764490"
+    },
+    {
+      "id": "b6874671a9ad",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "description": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "source": "WIRED",
+      "region": "North America",
+      "category": "Industry",
+      "published": "2026-12-20T10:30:00+00:00",
+      "image": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg"
+    },
+    {
+      "id": "89830750ad58",
+      "title": "Slide two hands across the face: how experts create AI-related signs for BSL",
+      "description": "A team of 46 deaf scientists, educators and linguists share their process for adding 100 new terms, which included AI slop, chatbot and deepfakeInventing new signs for British Sign Language users is no easy feat, especially when you’re trying to capture fast-moving concepts such as AI slop,...",
+      "link": "https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Research",
+      "published": "2026-12-20T08:00:03+00:00",
+      "image": "https://assets.guim.co.uk/images/eada8aa27c12fe2d5afa3a89d3fbae0d/fallback-logo.png"
+    },
+    {
+      "id": "9f89e30bc663",
+      "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
+      "description": "Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourselfYour sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she sounds desperate and of course you want to help.But before...",
+      "link": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-20T07:00:03+00:00",
+      "image": "https://i.guim.co.uk/img/media/ce0845237069786721d28e9ed0614fff296f3c35/2088_419_5104_4082/master/5104.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6197e6092eac41ab8f53917df235cc51"
+    },
+    {
+      "id": "331b92dcfe04",
+      "title": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
+      "description": "In the age of artificial intelligence, the hardest part of applied mathematics is no longer solving equations – it is figuring out what the problems actually are, according to a leading Hong Kong-based scholar. The remark comes after OpenAI released 12 mathematics manuscripts earlier this month,...",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Tools",
+      "published": "2026-12-20T03:00:05+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/4067d490-062d-4d3b-988d-09752689a032_79aa2476.jpg?itok=DwUOVSgJ&v=1797605240"
+    },
+    {
+      "id": "6d44c622e72e",
+      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+      "description": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breachesReader callout: tell us your experience with the Woolworths online outage and other cyber-attacksAs December rolls on, the arrival each day of the...",
+      "link": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Industry",
+      "published": "2026-12-20T02:27:23+00:00",
+      "image": "https://i.guim.co.uk/img/media/016b42ef5b3365037da639af246c11a0b8ad800a/468_0_4680_3744/master/4680.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7228a6c5aeb5b684c0d8f1fd809db55f"
+    },
+    {
+      "id": "3504c0d3188c",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Tools",
+      "published": "2026-12-19T20:43:28+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024"
+    },
+    {
+      "id": "8682114d5593",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Research",
+      "published": "2026-12-19T20:05:57+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
+    },
+    {
+      "id": "4a11fb23097e",
+      "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+      "description": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts sayA wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for...",
+      "link": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Tools",
+      "published": "2026-12-19T17:00:41+00:00",
+      "image": "https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=feee4cf80dc8a90669318c7a1327bcf5"
+    },
+    {
+      "id": "7b307f819c62",
+      "title": "The year AI got better, and the backlash got worse",
+      "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "region": "North America",
+      "category": "Research",
+      "published": "2026-12-19T15:00:00+00:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "9940cb1206e5",
+      "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+      "description": "Elliot Callender, 22, said the OpenAI Hugging Face hack moved him to dedicate his time to activismElliot Callender had been stationed on a busy street corner in downtown San Francisco for nearly a month. On Thursday, the 22-year-old was sitting in a wheelchair, wearing a black snowsuit with his...",
+      "link": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-19T14:00:39+00:00",
+      "image": "https://i.guim.co.uk/img/media/44f13d3754e4dcc1611e79e468ce6683820f59c7/179_0_5356_4284/master/5356.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7f888e36b705c05a27391dedd85d4657"
+    },
+    {
+      "id": "a5e8789c19d1",
+      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+      "description": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressuresLeading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people...",
+      "link": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Research",
+      "published": "2026-12-19T14:00:38+00:00",
+      "image": "https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c0ea5d4d9bde5f46f24420b0af19c4ed"
+    },
+    {
+      "id": "3d07e29eaf24",
+      "title": "Of course AI can’t make GTA VI",
+      "description": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that...",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge",
+      "region": "North America",
+      "category": "Tools",
+      "published": "2026-12-19T14:00:00+00:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "2036ecbb752e",
+      "title": "Our favorite Installer things of 2026",
+      "description": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional...",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge",
+      "region": "North America",
+      "category": "Industry",
+      "published": "2026-12-19T13:00:00+00:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "75c6643e1b18",
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "description": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "source": "WIRED",
+      "region": "North America",
+      "category": "Policy",
+      "published": "2026-12-19T13:00:00+00:00",
+      "image": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg"
+    },
     {
       "id": "71de91de40d2",
       "title": "‘It’s me but not me’: can AI give good beauty advice?",
@@ -236,17 +423,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
     },
     {
-      "id": "bc09bae4623b",
-      "title": "Doctors fear AI could hurt patients, but they’re still training it",
-      "description": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose diseaseFor roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs...",
-      "link": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Tools",
-      "published": "2026-12-18T12:51:48+00:00",
-      "image": "https://i.guim.co.uk/img/media/c11126b9769c4e5a0433805bfad5ec21fbf07f2a/0_1352_3863_3090/master/3863.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3630505c5bad642ca27968f05bc596f0"
-    },
-    {
       "id": "f6238f54f3fa",
       "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
       "description": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
@@ -289,28 +465,6 @@
       "category": "Research",
       "published": "2026-12-18T10:30:00+00:00",
       "image": "https://media.wired.com/photos/6b24845fa270127231ddec95/master/pass/Politics_You%20Can%20Be%20A%20Polyamorous%20AI%20Researcher%20With%20A%20Top-Secret%20Clearance,%20Experts%20Say_v1.jpg"
-    },
-    {
-      "id": "fc0a2d7109bc",
-      "title": "UK immigration used child refugees’ images without consent to test AI age verification",
-      "description": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups sayThe British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about...",
-      "link": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-18T09:00:02+00:00",
-      "image": "https://i.guim.co.uk/img/media/39952824b3751d8fe2de000c9f6162a4e0db60ca/688_0_6880_5504/master/6880.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a96031d038684327258a1d556657ce23"
-    },
-    {
-      "id": "a335a6b0af53",
-      "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
-      "description": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record• Have you protected your passwords? What to do if you’re caught in a data hackBritain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national...",
-      "link": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-18T08:22:11+00:00",
-      "image": "https://i.guim.co.uk/img/media/dfe8087e539ab79a1749482134e517eb4c79d7fa/985_392_4141_3313/master/4141.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=eba002001c850124446fd65f6372e65d"
     },
     {
       "id": "3f0e683ce52b",
@@ -399,160 +553,6 @@
       "category": "Education",
       "published": "2026-12-18T04:15:08+00:00",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/20a08054-b294-41c4-acc2-3a70335b02aa_200c34a2.jpg?itok=EQLZ-7mZ&v=1797559502"
-    },
-    {
-      "id": "9111196cefdd",
-      "title": "China’s brain-computer interface gains put it ahead in tech race",
-      "description": "Developments in brain-computer interfaces this year have improved lives in China and cemented its leadership in the emerging technology. Patients began receiving NEO, the world’s first brain implant approved for commercial use. Another device restored the ability to communicate verbally in...",
-      "link": "https://www.scmp.com/plus/news/china/science/article/3378543/chinas-brain-computer-interface-gains-put-it-ahead-tech-race",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "category": "Research",
-      "published": "2026-12-18T04:15:06+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/7bf9d4a6-7d7f-4713-81ec-27fbe7082011_7a109483.jpg?itok=ex3B_GwK&v=1797566958"
-    },
-    {
-      "id": "41f1bcfecaee",
-      "title": "Chinese chipmaker Rayson soars as much as 53% in Hong Kong debut after raising US$129m",
-      "description": "Chinese independent embedded memory maker Rayson Hi-Tech surged as much as 53 per cent in its Hong Kong debut on Friday after raising HK$1.01 billion (US$129 million) in its initial public offering. The shares closed at HK$313, up 43.6 per cent from the offering price of HK$218, after opening at...",
-      "link": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "category": "Industry",
-      "published": "2026-12-18T03:17:14+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/8623d152-06f7-4c56-9a33-6ff4f7107a05_dba34cf2.jpg?itok=qi6u46qh&v=1797563822"
-    },
-    {
-      "id": "351730ffac37",
-      "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – as it happened",
-      "description": "This live blog is now closed.Full report: US House and Senate override Trump’s veto of Epstein bill to make it law without his approvalSign up for the Breaking News US emailThe House debate on overriding Donald Trump’s 11th-hour veto of a bill that would have accelerated the release of...",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-18T02:51:37+00:00",
-      "image": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=4119a654338956a6bcf9465a58145b62"
-    },
-    {
-      "id": "98ac02a12d2c",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "description": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "source": "The Verge",
-      "region": "North America",
-      "category": "Policy",
-      "published": "2026-12-18T02:01:55+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "56dad2dbf723",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Research",
-      "published": "2026-12-18T01:32:25+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800"
-    },
-    {
-      "id": "93bb0332aa06",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "description": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Tools",
-      "published": "2026-12-18T01:02:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675"
-    },
-    {
-      "id": "ca44e2b10145",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "source": "OpenAI Blog",
-      "region": "North America",
-      "category": "Tools",
-      "published": "2026-12-18T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&amp;h=900&amp;fit=fill"
-    },
-    {
-      "id": "1867531c4f17",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "description": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "link": "https://openai.com/business/customer-stories/qodo",
-      "source": "OpenAI Blog",
-      "region": "North America",
-      "category": "Research",
-      "published": "2026-12-18T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&amp;h=900&amp;fit=fill"
-    },
-    {
-      "id": "77d4c83131f8",
-      "title": "Market beyond your means",
-      "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "link": "https://openai.com/index/market-beyond-your-means",
-      "source": "OpenAI Blog",
-      "region": "North America",
-      "category": "Tools",
-      "published": "2026-12-18T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&amp;h=900&amp;fit=fill"
-    },
-    {
-      "id": "ccd18828af02",
-      "title": "From better models to faster inference with Etched",
-      "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "link": "https://openai.com/index/faster-inference-with-etched",
-      "source": "OpenAI Blog",
-      "region": "North America",
-      "category": "Research",
-      "published": "2026-12-18T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&amp;h=900&amp;fit=fill"
-    },
-    {
-      "id": "e7d9c6e494fe",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "description": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Policy",
-      "published": "2026-12-17T22:16:36+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800"
-    },
-    {
-      "id": "1c32a1be8352",
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "description": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides...",
-      "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "source": "The Verge",
-      "region": "North America",
-      "category": "Policy",
-      "published": "2026-12-17T21:56:23+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "2863786c254c",
-      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-      "description": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
-      "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-      "source": "WIRED",
-      "region": "North America",
-      "category": "Research",
-      "published": "2026-12-17T21:19:42+00:00",
-      "image": "https://media.wired.com/photos/6b232b6a4bda9929262c4715/master/pass/Uncanny-Valley-Podcast-Lutnick-G20-Politics.jpg"
-    },
-    {
-      "id": "0c9173e5ced4",
-      "title": "To adapt an AI model to a small device, keep its training notes concise",
-      "description": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
-      "link": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-      "source": "MIT News",
-      "region": "North America",
-      "category": "Research",
-      "published": "2026-12-17T21:00:00+00:00",
-      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-csail-LARS2.jpg?itok=LHTQrmIf"
     }
   ]
 }
