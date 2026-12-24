@@ -1,9 +1,262 @@
 {
-  "updated": "2026-12-23T14:43:24.968153+00:00",
-  "source_count": 10,
+  "updated": "2026-12-24T14:43:30.710658+00:00",
+  "source_count": 9,
   "region_count": 3,
   "article_count": 50,
   "articles": [
+    {
+      "id": "f0de2137d33a",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "description": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge",
+      "region": "North America",
+      "category": "Policy",
+      "published": "2026-12-24T13:08:03+00:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "19db215db280",
+      "title": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications",
+      "description": "Chinese robotics leader Unitree Robotics said on Wednesday it had deployed humanoid robots in an automotive parts factory, in the latest example of the technology being applied to car manufacturing. The Hangzhou-based company said its dual-arm G1-D humanoids were being used for different tasks...",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Tools",
+      "published": "2026-12-24T13:00:08+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/de676336-53cd-4b89-997c-4edb81c8bd30_0442e6bb.jpg?itok=tEJd-HHr&v=1798101528"
+    },
+    {
+      "id": "609eef5f655c",
+      "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+      "description": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costsSending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them.Datacenters on US soil...",
+      "link": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-24T12:00:22+00:00",
+      "image": "https://i.guim.co.uk/img/media/4399f4864cf1133feb4d76427142d322d1d2428a/275_0_2501_2000/master/2501.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=acd31a75bc9561dde89ef88d1a584ceb"
+    },
+    {
+      "id": "9719f1feac5f",
+      "title": "The night sky is not your server farm",
+      "description": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do,...",
+      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "source": "The Verge",
+      "region": "North America",
+      "category": "Tools",
+      "published": "2026-12-24T12:00:00+00:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "4fe1953207ff",
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "description": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "source": "WIRED",
+      "region": "North America",
+      "category": "Industry",
+      "published": "2026-12-24T11:00:00+00:00",
+      "image": "https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/master/pass/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg"
+    },
+    {
+      "id": "073a9564461a",
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "description": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "source": "WIRED",
+      "region": "North America",
+      "category": "Industry",
+      "published": "2026-12-24T11:00:00+00:00",
+      "image": "https://media.wired.com/photos/6b230a3c26d1998d714c75e2/master/pass/Religious%20AI%20final.jpg"
+    },
+    {
+      "id": "c41995c46b9a",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "description": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\"...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge",
+      "region": "North America",
+      "category": "Research",
+      "published": "2026-12-24T10:50:37+00:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "6faf507c22b7",
+      "title": "Component shortages stall China’s top DUV toolmaker as it lags far behind ASML: report",
+      "description": "China’s domestic efforts to build deep ultraviolet (DUV) lithography machines – key systems used to manufacture semiconductor chips – still face serious production challenges, according to research firm SemiAnalysis, after the US Congress passed sweeping new restrictions targeting China’s access...",
+      "link": "https://www.scmp.com/tech/tech-war/article/3379256/component-shortages-stall-chinas-top-duv-toolmaker-it-lags-far-behind-asml-report",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Policy",
+      "published": "2026-12-24T09:00:31+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/0518974f-4377-4836-98ac-7b2d9853a78b_5d9e0516.jpg?itok=maEQhKQJ&v=1798102033"
+    },
+    {
+      "id": "8ad2649dc985",
+      "title": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
+      "description": "From the dramatic US attacks on Venezuela and Iran to the conviction of Russell Brand and the aggressive rise of AI – the past 12 months have seen a dizzying array of shocking news headlines. To help make sense of it all, the Guardian's editor-in-chief, Katharine Viner, speaks to Nosheen Iqbal...",
+      "link": "https://www.theguardian.com/news/video/2026/dec/24/2026-from-inside-the-newsroom-with-editor-in-chief-katharine-viner",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-24T09:00:03+00:00",
+      "image": "https://i.guim.co.uk/img/media/611c8cd46bfae0402cc608912fc7f4d118810f7d/285_0_1350_1080/master/1350.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c2bbf8f05bec4aafd5f2bf2f0ca862b1"
+    },
+    {
+      "id": "d693aa93a9b9",
+      "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+      "description": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collectionsWhen the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked into more closely, the university team knew...",
+      "link": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-24T07:00:54+00:00",
+      "image": "https://i.guim.co.uk/img/media/90bdde81ed7ac8c56c50e084e6cbc140428952a3/355_0_3014_2411/master/3014.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3226f0baeec192f31b9d979aab9f5ccd"
+    },
+    {
+      "id": "1a1eef63d535",
+      "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
+      "description": "A Chinese audio platform has blocked Anthropic’s web crawlers after accusing the US artificial intelligence company of aggressively scraping its podcast content, adding to a growing backlash against the Claude developer over its policies on AI research and data use. WavPub said in a statement on...",
+      "link": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Tools",
+      "published": "2026-12-24T07:00:17+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/6c9d333b-597e-42eb-b091-c911bfbbc221_d9acc0f9.jpg?itok=9KhVSXF7&v=1798080194"
+    },
+    {
+      "id": "744faee1cfde",
+      "title": "How the Guardian reported 2026 – podcast",
+      "description": "Editor-in-chief Katharine Viner looks back on the year, from AI to Trump to Burnham, and how the Guardian covered it“I absolutely feel more hopeful at the end of the year than I did at the beginning,” says Katharine Viner. “There are some green shoots all over the place that can show us a new...",
+      "link": "https://www.theguardian.com/news/audio/2026/dec/24/how-the-guardian-reported-2026-podcast",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-24T03:00:49+00:00",
+      "image": "https://i.guim.co.uk/img/media/8e2c9d846b7073806fee3302ceac4c7054ee33d4/65_0_3502_2800/master/3502.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2a8627c7a379e7e68aa636a13d1f25d8"
+    },
+    {
+      "id": "622875b23677",
+      "title": "China’s robotics sector hunts for high-quality data to fuel emerging industry’s growth",
+      "description": "China’s robotics industry is racing to secure tens of millions of hours of training data to power an upgrade in the “brains” of its humanoid robots – but the data-hungry sector is still struggling to separate the wheat from the chaff when it comes to video training footage. While analysts are...",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Research",
+      "published": "2026-12-24T03:00:16+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/aaa5d53e-7107-4308-b9ab-d7289a6f5747_4ad7e75e.jpg?itok=amVInw8S&v=1798074728"
+    },
+    {
+      "id": "d081f770ade7",
+      "title": "What is Yotpo and what was accessed? - video",
+      "description": "Millions of online shoppers have been caught up in a data breach involving Yotpo, a software platform many had 'never heard of'. Ikea, Liverpool FC and Kmart Australia are among thousands of companies worldwide that use the third-party platform and allow it to store customer data. Matilda...",
+      "link": "https://www.theguardian.com/global/video/2026/dec/24/what-is-yotpo-and-what-was-accessed-video",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Tools",
+      "published": "2026-12-23T23:40:59+00:00",
+      "image": "https://i.guim.co.uk/img/media/4383b0f58d27b01db4a7a325a4b2acb1e981ab1c/0_410_1080_864/master/1080.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4e2e7a8ca84506c2607186819a4a3c1b"
+    },
+    {
+      "id": "d6a049a6adeb",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Policy",
+      "published": "2026-12-23T22:19:38+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594"
+    },
+    {
+      "id": "6d62e59f10c1",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Research",
+      "published": "2026-12-23T18:51:10+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800"
+    },
+    {
+      "id": "67febf77c8f4",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "description": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Policy",
+      "published": "2026-12-23T18:12:10+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800"
+    },
+    {
+      "id": "eadd16e2a17d",
+      "title": "Ben Jennings on AI-enabled hacks at Christmas – cartoon",
+      "description": "Discover and buy more of Ben’s cartoons hereOrder your own print of this cartoon from the Guardian Print ShopBen’s latest book, Drawn to the Chaos, is available to order now Continue reading...",
+      "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/ben-jennings-ai-hacks-christmas-cartoon",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-23T17:56:11+00:00",
+      "image": "https://i.guim.co.uk/img/media/212ef2baae286d5503cf34ae8af41497b27a0b6c/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=1b53cf4dd38c2cce8c8b09eeb1ae0ea0"
+    },
+    {
+      "id": "6eeb0c764df0",
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "description": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictionsChina is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips.China...",
+      "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-23T17:14:53+00:00",
+      "image": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e8c34557190f420d85b49d9ca1edf47d"
+    },
+    {
+      "id": "7159fac2d307",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "description": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Tools",
+      "published": "2026-12-23T16:43:29+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800"
+    },
+    {
+      "id": "4492a7e7b77d",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "description": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "source": "The Verge",
+      "region": "North America",
+      "category": "Research",
+      "published": "2026-12-23T16:07:21+00:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "bb59e5501951",
+      "title": "Claude is refusing to do a ton of math now",
+      "description": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "The Verge",
+      "region": "North America",
+      "category": "Tools",
+      "published": "2026-12-23T15:13:22+00:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "8fb389bd68bb",
+      "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+      "description": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
+      "link": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+      "source": "MIT News",
+      "region": "North America",
+      "category": "Research",
+      "published": "2026-12-23T14:40:00+00:00",
+      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-eecs-Sam-Madden.jpg?itok=sY95ZHFc"
+    },
     {
       "id": "41aca3ba8785",
       "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
@@ -102,17 +355,6 @@
       "category": "Education",
       "published": "2026-12-23T10:30:00+00:00",
       "image": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/master/pass/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg"
-    },
-    {
-      "id": "6eeb0c764df0",
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "description": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictionsChina is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips.China...",
-      "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-23T10:23:24+00:00",
-      "image": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e8c34557190f420d85b49d9ca1edf47d"
     },
     {
       "id": "bbaf618bfa5c",
@@ -225,6 +467,39 @@
       "image": null
     },
     {
+      "id": "bcd06e8cd851",
+      "title": "Animating worlds",
+      "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "link": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI Blog",
+      "region": "North America",
+      "category": "Research",
+      "published": "2026-12-23T00:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&amp;h=900&amp;fit=fill"
+    },
+    {
+      "id": "c055e350d36b",
+      "title": "A Sonnet for Another Machine",
+      "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI Blog",
+      "region": "North America",
+      "category": "Research",
+      "published": "2026-12-23T00:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&amp;h=900&amp;fit=fill"
+    },
+    {
+      "id": "aefce83ed7f4",
+      "title": "Start Before You Feel Ready, and Other Advice from ‘This Week with EdSurge’ in 2026",
+      "description": "Listening to the year’s best episodes, educators discussed checking AI graders, honoring home languages, supporting new teachers, and more.",
+      "link": "https://www.edsurge.com/news/start-before-you-feel-ready-and-other-advice-from-this-week-with-edsurge-in-2026",
+      "source": "EdSurge",
+      "region": "North America",
+      "category": "Education",
+      "published": "2026-12-23T00:00:00+00:00",
+      "image": "https://images.ctfassets.net/eflsecw4kznd/KqLUkiypLwxi58Y6b60IE/f9e762e2784dac43e1ea5a859d0f8aad/shutterstock_2280717453.jpg?w=1200"
+    },
+    {
       "id": "dc702cd7b36d",
       "title": "Why an AI-Infused Curriculum Won’t Help Most Students",
       "description": "",
@@ -245,17 +520,6 @@
       "category": "Education",
       "published": "2026-12-23T00:00:00+00:00",
       "image": "https://images.ctfassets.net/eflsecw4kznd/4innqS290FsVmqXctM0hFc/8b638977d49cb86a65153e3a61fd1db3/shutterstock_2833594921.jpg?w=1200"
-    },
-    {
-      "id": "aefce83ed7f4",
-      "title": "Start Before You Feel Ready, and Other Advice from ‘This Week with EdSurge’ in 2026",
-      "description": "Listening to the year’s best episodes, educators discussed checking AI graders, honoring home languages, supporting new teachers, and more.",
-      "link": "https://www.edsurge.com/news/start-before-you-feel-ready-and-other-advice-from-this-week-with-edsurge-in-2026",
-      "source": "EdSurge",
-      "region": "North America",
-      "category": "Education",
-      "published": "2026-12-23T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/eflsecw4kznd/KqLUkiypLwxi58Y6b60IE/f9e762e2784dac43e1ea5a859d0f8aad/shutterstock_2280717453.jpg?w=1200"
     },
     {
       "id": "906b71cbf9f1",
@@ -289,270 +553,6 @@
       "category": "Tools",
       "published": "2026-12-22T22:00:13+00:00",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/ded854b7-c9ee-486a-9e6a-efc16da123a2_64dc648b.jpg?itok=1r-YfkMQ&v=1797926480"
-    },
-    {
-      "id": "b5b9fbbacd99",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "description": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Research",
-      "published": "2026-12-22T21:13:30+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000"
-    },
-    {
-      "id": "8b3743050b58",
-      "title": "AI agents are asking questions about their consciousness",
-      "description": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Industry",
-      "published": "2026-12-22T20:43:51+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675"
-    },
-    {
-      "id": "ab0aa941d4b6",
-      "title": "MIT community members elected to the National Academy of Inventors for 2026",
-      "description": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
-      "link": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
-      "source": "MIT News",
-      "region": "North America",
-      "category": "Policy",
-      "published": "2026-12-22T20:15:00+00:00",
-      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/hu-katabi-nai-2026.png?itok=-i-N7WdB"
-    },
-    {
-      "id": "4c46606257a2",
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "description": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "source": "The Verge",
-      "region": "North America",
-      "category": "Policy",
-      "published": "2026-12-22T19:43:10+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "daddcdbacd75",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI Blog",
-      "region": "North America",
-      "category": "Tools",
-      "published": "2026-12-22T19:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&amp;h=900&amp;fit=fill"
-    },
-    {
-      "id": "e948317589d4",
-      "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
-      "description": "AI companies are recklessly unleashing experimental AIs on to the public, with no regard for the consequencesWhy would machines ever want to take over the world? They might do what they’re told in an unintended way, like the fabled AI “paperclip maximizer” converting the iron in our blood into...",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Research",
-      "published": "2026-12-22T18:30:10+00:00",
-      "image": "https://i.guim.co.uk/img/media/eb1178366a65ee1f55e69c30b22ad3f008ae323a/247_0_2505_2006/master/2505.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=0db04888ace45b82cace5e9506bcc2ba"
-    },
-    {
-      "id": "e171ab47e3b4",
-      "title": "Machines aren’t out of control right now, humans are",
-      "description": "If we can’t rein in corporate executives, we won’t be able to rein in their technologyWelcome back to How We Win, a Guardian opinion series with bold ideas for America’s political future. Today’s edition was written by Rashad Robinson, a social justice leader and the national bestselling author...",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/17/artificial-intelligence-tech-executives",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-22T18:28:33+00:00",
-      "image": "https://i.guim.co.uk/img/media/2f8de6f654120c850d0f7a51880eb6372245f7ec/644_0_5001_4000/master/5001.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=c7d2ed22a16f117b953895fee0362d4c"
-    },
-    {
-      "id": "7130b0304bfd",
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "description": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "source": "WIRED",
-      "region": "North America",
-      "category": "Policy",
-      "published": "2026-12-22T18:00:43+00:00",
-      "image": "https://media.wired.com/photos/6b296a6cc60b182103d62d2b/master/pass/Security_Exclusive-Anthropic.gif"
-    },
-    {
-      "id": "d743440ea247",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "description": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Industry",
-      "published": "2026-12-22T16:41:50+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004"
-    },
-    {
-      "id": "ba026dcace41",
-      "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
-      "description": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasksMichael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer program by hand. He and other young engineers on his team at a Wisconsin software company...",
-      "link": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Industry",
-      "published": "2026-12-22T16:00:07+00:00",
-      "image": "https://i.guim.co.uk/img/media/bba2c4f6d8e15ada71c47d1078c83a3c8de2904e/227_0_5445_4358/master/5445.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1fab6581b1f82890065c157c778ee941"
-    },
-    {
-      "id": "5b4dd5c85efc",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "description": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Industry",
-      "published": "2026-12-22T15:45:15+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
-    },
-    {
-      "id": "7f8fbd8e1dbe",
-      "title": "Are we in the middle of the next crypto war?",
-      "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Industry",
-      "published": "2026-12-22T15:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800"
-    },
-    {
-      "id": "caa7b88a4a3d",
-      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-      "description": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandalThe US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence...",
-      "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-22T14:55:11+00:00",
-      "image": "https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=85a24b35c548c5738b1c351e2519e93b"
-    },
-    {
-      "id": "f8179f060b84",
-      "title": "AI changed work in 2026 – just not how most predicted",
-      "description": "Despite rapid development and immense changes, AI’s impact on jobs was less sweeping than expected this yearHello, TechScape readers! Danielle Abril here, editor of the Guardian’s Reworked series on AI and the future of work. This week, I’m taking over the newsletter to look back at what 2026...",
-      "link": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-22T14:33:22+00:00",
-      "image": "https://i.guim.co.uk/img/media/cc5b8c0e7695f4ff8f85fabfe7e45245dba4b777/358_0_4853_3882/master/4853.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=01a95cf5451f92b21fd49c249243eabe"
-    },
-    {
-      "id": "3510aa70d684",
-      "title": "Bringing real-time security oversight to AI agents",
-      "description": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "Google DeepMind",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-22T14:02:46+00:00",
-      "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo"
-    },
-    {
-      "id": "1ab1ddb165ca",
-      "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
-      "description": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this yearIn April this year, 15-year-old Mathias Habib took his own life.Mathias was the youngest of five siblings living in Rabieh near Beirut in Lebanon,...",
-      "link": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-22T14:00:07+00:00",
-      "image": "https://i.guim.co.uk/img/media/dcbebad34fbcd0b2558f1e01038c7ad6a8a65d55/49_78_1368_1094/master/1368.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b40282bec8e821bbec87a73058a5f01d"
-    },
-    {
-      "id": "6949a05d2c8f",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "description": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "source": "TechCrunch",
-      "region": "North America",
-      "category": "Tools",
-      "published": "2026-12-22T13:33:18+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104"
-    },
-    {
-      "id": "a1fbf9e545d8",
-      "title": "How the easing of US space export rules could complicate China’s commercial space ambitions",
-      "description": "The US earlier this week eased export controls on a range of space components while retaining licensing requirements for transactions involving China, signalling fresh challenges for Beijing in competing for overseas satellite missions. In this article, the South China Morning Post looks at the...",
-      "link": "https://www.scmp.com/tech/policy/article/3379012/how-easing-us-space-export-rules-could-complicate-chinas-commercial-space-ambitions",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "category": "Policy",
-      "published": "2026-12-22T13:30:09+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/6b454a87-4d28-4ebb-9c1d-a39b8d5f48eb_225b9c1d.jpg?itok=xvQzEj3Q&v=1797935647"
-    },
-    {
-      "id": "ec3f7b250448",
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "description": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and...",
-      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "source": "The Verge",
-      "region": "North America",
-      "category": "Research",
-      "published": "2026-12-22T13:27:18+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "766948d9472e",
-      "title": "China needs legal framework for robots, embodied AI, party journal says",
-      "description": "Robotics and embodied artificial intelligence systems present unique risks that require stricter safety standards and liability rules, according to a commentary published last week in the journal of the Communist Party’s Central Party School, as Beijing moves towards introducing its first...",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3379002/china-needs-legal-framework-robots-embodied-ai-party-journal-says",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "category": "Research",
-      "published": "2026-12-22T13:00:13+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/c70088e6-db8b-498d-8d6c-f73dc52934ad_1c62235c.jpg?itok=Se8-77eF&v=1797931306"
-    },
-    {
-      "id": "c2892ed48c19",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "link": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI Blog",
-      "region": "North America",
-      "category": "Tools",
-      "published": "2026-12-22T12:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill"
-    },
-    {
-      "id": "05ae3b09cf0c",
-      "title": "JD.com throws lifeline to Dreame to protect suppliers, jobs and robot vacuum tech",
-      "description": "Chinese e-commerce giant JD.com is stepping in to invest in financially struggling Dreame, betting on the Chinese robot vacuum maker’s technology and overseas presence. JD.com would inject an undisclosed amount of capital into Dreame to help it “get through its current difficulties”, the...",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3379019/jdcom-throws-lifeline-dreame-protect-suppliers-jobs-and-robot-vacuum-tech",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "category": "Tools",
-      "published": "2026-12-22T11:12:32+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/f6f45ade-8a94-46b2-b39a-51afb610d1d7_3a8f6e53.jpg?itok=gwUmSmeD&v=1797937810"
-    },
-    {
-      "id": "d4b9080e534d",
-      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
-      "description": "Software that promised to streamline has delivered confusion, pressure and privacy concernsWhen a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc.The tool assigned nurses to cover up to 15 patients and work as many as six 12-hour days in a...",
-      "link": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Ethics",
-      "published": "2026-12-22T11:00:03+00:00",
-      "image": "https://i.guim.co.uk/img/media/807f20449a9b5c6201188506713d74cfb9f10c69/0_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c61b17ac21163c8c98c98508af3d703d"
-    },
-    {
-      "id": "9adf401c950f",
-      "title": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
-      "description": "The company’s plan to seek support for its models’ conjectures undermines what scientific research is and how we benefit from itAI is coming for biology.Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling...",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Research",
-      "published": "2026-12-22T11:00:02+00:00",
-      "image": "https://i.guim.co.uk/img/media/67db80e248a2c49e927b2098f2b79d3ece876ed7/333_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=57a98e8853f133686beda9a4bb383e0c"
     }
   ]
 }
