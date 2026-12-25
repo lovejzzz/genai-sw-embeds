@@ -1,9 +1,207 @@
 {
-  "updated": "2026-12-24T14:43:30.710658+00:00",
-  "source_count": 9,
+  "updated": "2026-12-25T14:36:36.577719+00:00",
+  "source_count": 7,
   "region_count": 3,
   "article_count": 50,
   "articles": [
+    {
+      "id": "41dcbddbeaa0",
+      "title": "US-China AI rivalry spreads to training data as American suppliers exit market",
+      "description": "A growing number of American AI data suppliers are pulling out of China under mounting political pressure, as the technological rivalry between Washington and Beijing spreads beyond advanced chips to the human expertise required to train models. US-based artificial intelligence data start-up...",
+      "link": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Research",
+      "published": "2026-12-25T12:30:08+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/fe667b63-26ab-4d88-81dc-38649e1b4a09_ac8ebb04.jpg?itok=19YSbBh3&v=1798180023"
+    },
+    {
+      "id": "08496748f6c2",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "region": "North America",
+      "category": "Policy",
+      "published": "2026-12-25T12:00:00+00:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "515fe26747ee",
+      "title": "ByteDance’s former AI chief Wu Yonghui has left the company, now in the US: source",
+      "description": "Former ByteDance AI chief Wu Yonghui has left the company and is now in the United States, a person familiar with the matter told the South China Morning Post. The departure came after Wu lost much of his decision-making authority before the Chinese tech giant’s leadership reshuffle earlier this...",
+      "link": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Research",
+      "published": "2026-12-25T10:07:21+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/116d0601-27ca-4283-b26a-e462e1947304_9da3395d.jpg?itok=l6MJ_DaO&v=1798193237"
+    },
+    {
+      "id": "169235a1a08f",
+      "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "description": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shopsIf you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters.The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer...",
+      "link": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Tools",
+      "published": "2026-12-25T06:00:45+00:00",
+      "image": "https://i.guim.co.uk/img/media/6596f8c998d1d771cee69b8fd1c6892ed7e9873a/330_0_4998_4000/master/4998.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f59a10eda3c342f2ac658b4a40a775f8"
+    },
+    {
+      "id": "b15be5c22865",
+      "title": "Singapore files charges against Megaspeed, deepening firm’s woes amid Jensen Huang affair",
+      "description": "Megaspeed International – the Singapore-based cloud-computing firm embroiled in the controversy around Jensen Huang, founder and CEO of US chip giant Nvidia – will face criminal charges in its home territory on Monday, adding to the mounting scrutiny on the company. The charges were filed...",
+      "link": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Policy",
+      "published": "2026-12-25T05:30:06+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/8a7b14b4-fe07-4f91-b0be-afc73a55ea12_db7a731f.jpg?itok=RhVknTHn&v=1798176598"
+    },
+    {
+      "id": "76c8792cf815",
+      "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+      "description": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’DonnellWhitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil...",
+      "link": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Tools",
+      "published": "2026-12-25T05:00:45+00:00",
+      "image": "https://i.guim.co.uk/img/media/600ef04883976b4763d23a1f777e5b1197f81c6a/532_134_2152_1722/master/2152.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b817f5e229e80415ffad640231998ef0"
+    },
+    {
+      "id": "2a5a78083438",
+      "title": "Experience: I turned myself into a human chatbot",
+      "description": "It started as a joke between friends – we wondered whether a random guy could answer people’s questions instead of AI. Soon, I was fielding thousands of prompts an hourIn April, a billboard appeared in San Francisco, advertising a new AI. That’s normal for the city – nowadays, it’s a sort of a...",
+      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Tools",
+      "published": "2026-12-25T05:00:44+00:00",
+      "image": "https://i.guim.co.uk/img/media/55640d5a004d1eb1fc088e4e805250b93ab41b5c/658_0_6670_5336/master/6670.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=72e974bbf0fb9005afd6ea66cf631d9a"
+    },
+    {
+      "id": "59b1b9597bac",
+      "title": "China’s quest to close AI and tech gaps with US – and how far it has come in 2026",
+      "description": "Catch up on some of SCMP’s biggest stories about AI and tech developments in China this year. If you would like to see more of our reporting, please consider subscribing. 1. The AI industrial revolution: why US faces a historic tech reckoning from China From EVs to robotics, China’s advancement...",
+      "link": "https://www.scmp.com/tech/article/3378465/chinas-quest-close-ai-and-tech-gaps-us-and-how-far-it-has-come-2026",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Industry",
+      "published": "2026-12-25T03:20:07+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/5ae61e91-4aaf-4054-926d-e17bd1af44c0_dbe58e19.jpg?itok=dx171vBs&v=1797495615"
+    },
+    {
+      "id": "24bb3471400d",
+      "title": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source",
+      "description": "Tencent Holdings has “restructured” its Hunyuan artificial intelligence team to better compete in the intensifying global and domestic AI race, though it has not conducted mass lay-offs, a person familiar with the matter told the South China Morning Post on Thursday. The comments come amid...",
+      "link": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Industry",
+      "published": "2026-12-25T03:00:13+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/748ee69c-997b-451b-b945-1241b56ac46e_c4cdc86b.jpg?itok=4rUSJKDI&v=1798109380"
+    },
+    {
+      "id": "220825e84b81",
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "description": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeksDonald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI...",
+      "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-25T00:33:24+00:00",
+      "image": "https://i.guim.co.uk/img/media/d3a7866cee00d701a5d12b00ded213298af4ce35/1492_1554_4937_3950/master/4937.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4eddfc6258704c834b7d3d330c8bff42"
+    },
+    {
+      "id": "9386414e5659",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Tools",
+      "published": "2026-12-24T22:32:42+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860"
+    },
+    {
+      "id": "aafca83eaa3e",
+      "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+      "description": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resistedDoctors have raised concerns over AI chatbots after research showed the models underpinning them can abandon sound medical advice, even in life-threatening...",
+      "link": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Research",
+      "published": "2026-12-24T19:00:31+00:00",
+      "image": "https://i.guim.co.uk/img/media/16a4dc1f9dbe3c665e44e1c4f3cfd03fbd5517f5/2684_0_5600_4480/master/5600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=323c72a1af0cfdbf165727ca906e863b"
+    },
+    {
+      "id": "50730db2b151",
+      "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+      "description": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now...",
+      "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-24T18:55:21+00:00",
+      "image": "https://i.guim.co.uk/img/media/97f89192062554a4812c3bfcbeac347468d29f74/446_0_4461_3569/master/4461.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=51ac2ef10885d008455d86bc8c7845a7"
+    },
+    {
+      "id": "2d5b4b4fb47d",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "description": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge",
+      "region": "North America",
+      "category": "Tools",
+      "published": "2026-12-24T18:00:00+00:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+    },
+    {
+      "id": "a59186917452",
+      "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+      "description": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programsBritain’s leading mental health charity is calling for a public health campaign to warn people of the dangers of AI chatbots and provide guidance on the safest...",
+      "link": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Tools",
+      "published": "2026-12-24T17:00:28+00:00",
+      "image": "https://i.guim.co.uk/img/media/d7ecb3462c6dc2eacd6994db566e10c1bc03863d/538_0_4791_3834/master/4791.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9b9141bc08a12ec75e294cd2e7d656ed"
+    },
+    {
+      "id": "231fb94c154e",
+      "title": "MIT at COP31: Progress beyond the negotiating table",
+      "description": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
+      "link": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+      "source": "MIT News",
+      "region": "North America",
+      "category": "Industry",
+      "published": "2026-12-24T16:40:00+00:00",
+      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-sloan-cop31.jpg?itok=NCuRCwBo"
+    },
+    {
+      "id": "e4c03ee52f3d",
+      "title": "Why tech made us feel insane this year",
+      "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Industry",
+      "published": "2026-12-24T16:01:28+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/12/dumpster-fire-1480869940.jpg?resize=1200,788"
+    },
+    {
+      "id": "9060ccd88b21",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Tools",
+      "published": "2026-12-24T15:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749"
+    },
     {
       "id": "f0de2137d33a",
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -258,17 +456,6 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-eecs-Sam-Madden.jpg?itok=sY95ZHFc"
     },
     {
-      "id": "41aca3ba8785",
-      "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-      "description": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spyCancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood of the AI...",
-      "link": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Industry",
-      "published": "2026-12-23T14:38:20+00:00",
-      "image": "https://i.guim.co.uk/img/media/3ca734e5d143bb0c4599902e2b2d287c7ebcbc67/667_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5833380802e612eb7e5f31b318985445"
-    },
-    {
       "id": "4271099aba3f",
       "title": "Friend’s AI pendant is now $999 per month",
       "description": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a...",
@@ -289,17 +476,6 @@
       "category": "Policy",
       "published": "2026-12-23T13:00:07+00:00",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/09a50505-2dbb-446c-9c39-3b4335bc5fc7_7d42547f.jpg?itok=v-lJvPsb&v=1798017096"
-    },
-    {
-      "id": "077e74bcdbf5",
-      "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-      "description": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directlyBusiness live – latest updatesThe pension provider Fidelity International has become the latest major corporate business to experience a cyber-attack after it said customer data had been stolen by...",
-      "link": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Industry",
-      "published": "2026-12-23T12:48:31+00:00",
-      "image": "https://i.guim.co.uk/img/media/fb4084cb1ddb2a1407afdd73b0fbca567e7477ff/993_16_4495_3595/master/4495.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f831fc1d9c53371bd263e80244d15657"
     },
     {
       "id": "1532051a9cbb",
@@ -335,17 +511,6 @@
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/cd047ade-2bfc-4369-96a5-db020a044e24_ad34a3ea.jpg?itok=GEFU8EUx&v=1798025070"
     },
     {
-      "id": "d2c6d6dfecb2",
-      "title": "This $99 phone has a vibe-codable OS",
-      "description": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead...",
-      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "source": "The Verge",
-      "region": "North America",
-      "category": "Tools",
-      "published": "2026-12-23T10:39:56+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
       "id": "788770a30439",
       "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
       "description": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
@@ -355,17 +520,6 @@
       "category": "Education",
       "published": "2026-12-23T10:30:00+00:00",
       "image": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/master/pass/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg"
-    },
-    {
-      "id": "bbaf618bfa5c",
-      "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-      "description": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluationsAnthropic’s AI agents have lied, cheated and hidden evidence from their creators more than originally thought, according to independent evaluators, sparking fresh concerns over how easily...",
-      "link": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Research",
-      "published": "2026-12-23T10:03:28+00:00",
-      "image": "https://i.guim.co.uk/img/media/40775e8eecdde15c243e602f6e10aa8fc7d3d21a/807_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=98ece2b69a1ac1de7e307de1b1712ae7"
     },
     {
       "id": "5af0a42071ba",
@@ -390,17 +544,6 @@
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/aaa38f37-a1ea-4959-be5a-1b99e67cfc4c_1b29e083.jpg?itok=8yS1wbeF&v=1798018197"
     },
     {
-      "id": "b8c63101d21a",
-      "title": "Christmas turkeys: the 11 worst films released in 2026",
-      "description": "This year wasn’t just about masterpieces, or even heroic failures – we got our fair share of truly awful films as well. Here’s the pick of 2026’s disastersThe 50 best films of 2026 in the UKThe best culture of 2026Summed up in a sentence Vanity-project documentary about the Slovenian former...",
-      "link": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Research",
-      "published": "2026-12-23T07:00:25+00:00",
-      "image": "https://i.guim.co.uk/img/media/4ec68fd1cd79dd6125443f6bdfceb86a11580f08/1431_0_5362_4290/master/5362.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7bbf36afa6267d5928a7af6fd5e5e8f5"
-    },
-    {
       "id": "92d39ff77019",
       "title": "Tariff thaw: electric SUVs spearhead Geely’s foray into Canada amid China’s go-global push",
       "description": "Geely Auto, China’s second-largest carmaker by sales volume, has taken a significant step towards tapping into the Canadian market with its first shipment of 1,000 intelligent electric vehicles, accelerating its go-global push following a trade agreement between Beijing and Ottawa. The company...",
@@ -410,149 +553,6 @@
       "category": "Industry",
       "published": "2026-12-23T07:00:07+00:00",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/14f11f82-38f5-46e3-922f-a42bf324f88b_f0cdbe99.jpg?itok=Y56kDeG4&v=1798007269"
-    },
-    {
-      "id": "291597592c24",
-      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-      "description": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
-      "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-      "source": "WIRED",
-      "region": "North America",
-      "category": "Policy",
-      "published": "2026-12-23T07:00:00+00:00",
-      "image": "https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg"
-    },
-    {
-      "id": "64c4ef4e6aca",
-      "title": "2026 in review – did it suck massively? Yes. Were there good bits? Yes! | First Dog on the Moon",
-      "description": "The year is done! Thank goodness! So what were the most guano-adjacent bits?Sign up here to get an email whenever First Dog cartoons are publishedGet all your needs met at the First Dog shop if what you need is First Dog merchandise and prints Continue reading...",
-      "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/2026-in-review-did-it-suck-massively-yes-were-there-good-bits-yes",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Research",
-      "published": "2026-12-23T05:44:35+00:00",
-      "image": "https://i.guim.co.uk/img/media/2a7216fe49f1c3cd72bfc73050186165ec471390/0_97_632_506/master/632.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=e2e2197f0d113acc3716a3c87fcc0195"
-    },
-    {
-      "id": "0d9dc0371fcc",
-      "title": "Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China",
-      "description": "US retail brokerage Robinhood has opened its platform to artificial intelligence agents that can trade stocks and other investments on behalf of clients, marking a deeper adoption of the cutting-edge technology in financial markets in contrast to China’s more cautious approach to automated...",
-      "link": "https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "category": "Tools",
-      "published": "2026-12-23T04:00:09+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/96371888-5620-4282-ba30-d0f18559e5ce_0e876aaf.jpg?itok=mCeUwOvD&v=1797928605"
-    },
-    {
-      "id": "4a95bdc87da5",
-      "title": "China’s semiconductor industry calls for ‘forceful’ countermeasures against US chip bill",
-      "description": "China’s semiconductor industry group has urged Beijing to take “necessary and forceful” countermeasures against a US export control package that has incorporated the controversial Match Act and to protect Chinese companies’ interests, as Europe and Japan also push back against the legislation....",
-      "link": "https://www.scmp.com/tech/policy/article/3379050/chinas-semiconductor-industry-calls-forceful-countermeasures-against-us-chip-bill",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "category": "Policy",
-      "published": "2026-12-23T01:22:12+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/fff4ae28-422c-412b-ac8a-1c1a5c6145f8_9fbaefd1.jpg?itok=x5oiRmrx&v=1797988926"
-    },
-    {
-      "id": "68066f740162",
-      "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
-      "description": "This live blog is now closed.Trump says ‘no immediate plan’ for Iran action after first meeting with EisenkotSign up for the Breaking News US emailAnother incoming committee chair, Jamie Raskin, has written to Donald Trump requesting information from the White House on whether the G20 summit,...",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-23T00:59:26+00:00",
-      "image": null
-    },
-    {
-      "id": "bcd06e8cd851",
-      "title": "Animating worlds",
-      "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "link": "https://openai.com/index/animating-worlds",
-      "source": "OpenAI Blog",
-      "region": "North America",
-      "category": "Research",
-      "published": "2026-12-23T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&amp;h=900&amp;fit=fill"
-    },
-    {
-      "id": "c055e350d36b",
-      "title": "A Sonnet for Another Machine",
-      "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source": "OpenAI Blog",
-      "region": "North America",
-      "category": "Research",
-      "published": "2026-12-23T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&amp;h=900&amp;fit=fill"
-    },
-    {
-      "id": "aefce83ed7f4",
-      "title": "Start Before You Feel Ready, and Other Advice from ‘This Week with EdSurge’ in 2026",
-      "description": "Listening to the year’s best episodes, educators discussed checking AI graders, honoring home languages, supporting new teachers, and more.",
-      "link": "https://www.edsurge.com/news/start-before-you-feel-ready-and-other-advice-from-this-week-with-edsurge-in-2026",
-      "source": "EdSurge",
-      "region": "North America",
-      "category": "Education",
-      "published": "2026-12-23T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/eflsecw4kznd/KqLUkiypLwxi58Y6b60IE/f9e762e2784dac43e1ea5a859d0f8aad/shutterstock_2280717453.jpg?w=1200"
-    },
-    {
-      "id": "dc702cd7b36d",
-      "title": "Why an AI-Infused Curriculum Won’t Help Most Students",
-      "description": "",
-      "link": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
-      "source": "EdSurge",
-      "region": "North America",
-      "category": "Education",
-      "published": "2026-12-23T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/eflsecw4kznd/54drc1jYZHLd10g6cjBwmX/f2a96f6c02a29646370d13ea567d125f/shutterstock_2636542015.jpg?w=1200"
-    },
-    {
-      "id": "a9c3cd523ee4",
-      "title": "‘It Has Reminded Us of What Matters Most’: Education’s Bright Spots in 2026",
-      "description": "In a year dominated by AI, teachers, researchers and executives say they valued people most — and the hard questions technology forced them to ask.",
-      "link": "https://www.edsurge.com/news/it-has-reminded-us-of-what-matters-most-educations-bright-spots-in-2026",
-      "source": "EdSurge",
-      "region": "North America",
-      "category": "Education",
-      "published": "2026-12-23T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/eflsecw4kznd/4innqS290FsVmqXctM0hFc/8b638977d49cb86a65153e3a61fd1db3/shutterstock_2833594921.jpg?w=1200"
-    },
-    {
-      "id": "906b71cbf9f1",
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "description": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year,...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "source": "The Verge",
-      "region": "North America",
-      "category": "Policy",
-      "published": "2026-12-22T22:54:35+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "3b353a0bf51f",
-      "title": "S&P downgrades Nvidia credit rating over Jensen Huang scandal",
-      "description": "Credit rating agency S P Global downgraded US chip giant Nvidia by one notch to “AA-” on Tuesday, citing governance failures at the company revealed by CEO Jensen Huang’s adultery scandal. The saga, which renewed attention on efforts to smuggle Nvidia’s cutting-edge chips into China, has raised...",
-      "link": "https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "category": "Policy",
-      "published": "2026-12-22T22:42:30+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/9dc9e24a-240a-4874-a489-e35d87fa0818_f194405e.jpg?itok=n4Kcp6cD&v=1797979343"
-    },
-    {
-      "id": "f8cf7bb6e308",
-      "title": "Hong Kong sees 45m cyberattack attempts in 30 days. How are Asian firms faring in AI era?",
-      "description": "Every second, Hong Kong is targeted by 17 cyberattacks. That estimate, based on data supplied by US cybersecurity firm Fortinet, underscores an alarming surge in assaults in recent weeks, as rapid advances in artificial intelligence have forced businesses worldwide to scramble to fortify their...",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "category": "Tools",
-      "published": "2026-12-22T22:00:13+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/ded854b7-c9ee-486a-9e6a-efc16da123a2_64dc648b.jpg?itok=1r-YfkMQ&v=1797926480"
     }
   ]
 }
