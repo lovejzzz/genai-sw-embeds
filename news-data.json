@@ -1,9 +1,152 @@
 {
-  "updated": "2026-12-25T14:36:36.577719+00:00",
-  "source_count": 7,
+  "updated": "2026-12-26T14:00:45.993323+00:00",
+  "source_count": 6,
   "region_count": 3,
   "article_count": 50,
   "articles": [
+    {
+      "id": "35524e086fe2",
+      "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+      "description": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary peopleArtificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers’ completion of legal...",
+      "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Research",
+      "published": "2026-12-26T13:00:23+00:00",
+      "image": "https://i.guim.co.uk/img/media/d28c74501d24d7ffd145b235c9b782435d12c168/7_56_3951_3162/master/3951.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=805e18bb2f800af54e088e49cf6de701"
+    },
+    {
+      "id": "1d016c8d96ef",
+      "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+      "description": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption?The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence. Now they want to be the beautiful people too.The...",
+      "link": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-26T11:00:22+00:00",
+      "image": "https://i.guim.co.uk/img/media/87fe7eceeb30d0dd671cfc6b0c19f4f17d5fc7b2/622_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b98c8135cbf5e6fa3ec52a5bdd747249"
+    },
+    {
+      "id": "699c17e0a013",
+      "title": "Year in Patriarchy: Outrageous lobster salads, elusive Epstein files, and widespread misogynymaxxing | Arwa Mahdawi",
+      "description": "Gloria Steinem said: ‘If you’re not hopeful, you’ve given up.’ Here’s hoping for a better 2027I tried, OK? I tried very hard to come up with a cheerful way to kick off this 2026 recap. Something uplifting. Something that didn’t plunge us all immediately into doom, gloom and general dystopia....",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/26/2026-year-in-patriarchy",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-26T11:00:20+00:00",
+      "image": "https://i.guim.co.uk/img/media/1c3dc7f2d598c8f93c8df39a17a951ba5670685f/400_0_4000_3201/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=9d0a93de02a2ddbf5870232f2dfc4011"
+    },
+    {
+      "id": "d59e9a19eba7",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "description": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "source": "WIRED",
+      "region": "North America",
+      "category": "Policy",
+      "published": "2026-12-26T10:30:00+00:00",
+      "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg"
+    },
+    {
+      "id": "087bac7326ac",
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "description": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "source": "WIRED",
+      "region": "North America",
+      "category": "Tools",
+      "published": "2026-12-26T10:00:00+00:00",
+      "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg"
+    },
+    {
+      "id": "386111b27e09",
+      "title": "Western public opinion towards AI defined by distrust, survey finds",
+      "description": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower...",
+      "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-26T08:08:11+00:00",
+      "image": "https://i.guim.co.uk/img/media/0e288f449bc8566b8504016a0084cc042be319ed/53_0_2503_2002/master/2503.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6718bd58d8072954b845caf6fb60e413"
+    },
+    {
+      "id": "0c73984c0350",
+      "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+      "description": "The world showed more resilience than expected in 2026, but a range of forces could upset its stabilityThe global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience...",
+      "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-26T08:00:16+00:00",
+      "image": "https://i.guim.co.uk/img/media/e304922b1742f8abb9512b6c85d484878c2dd647/667_0_3333_2668/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5a866155dbff92e5735e9d5c6d44f889"
+    },
+    {
+      "id": "2e338e0a241a",
+      "title": "At Huawei EV partner Seres, AI is both a selling point and a barrier to going global",
+      "description": "China wants to harness “new quality productive forces” to upgrade its vast industrial base. Last month, I saw this attempted upgrading close-up during a tour of a sprawling car factory in the southwestern Chinese city of Chongqing, where Chinese carmaker Seres Group and domestic tech giant...",
+      "link": "https://www.scmp.com/tech/big-tech/article/3379387/huawei-ev-partner-seres-ai-both-selling-point-and-barrier-going-global",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Policy",
+      "published": "2026-12-26T06:38:09+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/cdef9a31-f18e-4a37-8357-0be7d2eb2f09_563e96b2.jpg?itok=tjOeIs4q&v=1798267031"
+    },
+    {
+      "id": "27e7db19fa62",
+      "title": "From Xi-Trump-Putin trilateral to AI in maths: top 10 SCMP expert interviews in 2026",
+      "description": "Catch up on SCMP’s Open Questions and Open Dialogue interviews, featuring leading thinkers, economists and strategists on the biggest geopolitical and economic shifts of 2026. If you would like to see more of our reporting, please consider subscribing. 1. Historian Wang Gungwu on why Xi thinks...",
+      "link": "https://www.scmp.com/news/china/article/3378469/xi-trump-putin-trilateral-ai-maths-top-10-scmp-expert-interviews-2026",
+      "source": "South China Morning Post",
+      "region": "Asia",
+      "category": "Industry",
+      "published": "2026-12-26T03:20:09+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/6a9e583a-7879-4b72-b41e-0eb46d1c273b_4cef1663.jpg?itok=9oMmbGxj&v=1797497462"
+    },
+    {
+      "id": "8c51b105bafe",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "region": "North America",
+      "category": "Policy",
+      "published": "2026-12-25T23:25:29+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800"
+    },
+    {
+      "id": "42062f264a7d",
+      "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+      "description": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live byReflecting on their choice of “human” as the Cambridge Dictionary’s word...",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-25T17:30:01+00:00",
+      "image": "https://i.guim.co.uk/img/media/eaea0f3b0e7d7779e0045f25390f88b348c64d25/688_0_6880_5504/master/6880.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=ec822f9b4da7d044a6c6c3939e37e692"
+    },
+    {
+      "id": "af7282862fcc",
+      "title": "OpenAI’s rogue model must do better, just like me | Brief letters",
+      "description": "Wayward AI and school reports | Dirty drinking | Clint Eastwood | Health queries | Church donation | Nominative determinismI was delighted to hear the poetic creativity of OpenAI’s latest rogue model described by its creators as “unexpected goal drift” (OpenAI shuts down test model after it...",
+      "link": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Research",
+      "published": "2026-12-25T17:26:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/2c401f47d525d556f198a0a50dda6b3a8e96ff45/583_0_2917_2333/master/2917.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4d38dee5ebc78f9b034a3261ead397a3"
+    },
+    {
+      "id": "eeb444417d05",
+      "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+      "description": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, as Queen Camilla missed the...",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+      "source": "The Guardian",
+      "region": "Europe",
+      "category": "Policy",
+      "published": "2026-12-25T15:10:36+00:00",
+      "image": "https://i.guim.co.uk/img/media/ad40eba8098c56bf2ac875480e9d25d1185988a8/508_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fe8ea7e397a19434a010fd5d1371eb3b"
+    },
     {
       "id": "41dcbddbeaa0",
       "title": "US-China AI rivalry spreads to training data as American suppliers exit market",
@@ -225,17 +368,6 @@
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/de676336-53cd-4b89-997c-4edb81c8bd30_0442e6bb.jpg?itok=tEJd-HHr&v=1798101528"
     },
     {
-      "id": "609eef5f655c",
-      "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
-      "description": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costsSending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them.Datacenters on US soil...",
-      "link": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-24T12:00:22+00:00",
-      "image": "https://i.guim.co.uk/img/media/4399f4864cf1133feb4d76427142d322d1d2428a/275_0_2501_2000/master/2501.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=acd31a75bc9561dde89ef88d1a584ceb"
-    },
-    {
       "id": "9719f1feac5f",
       "title": "The night sky is not your server farm",
       "description": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do,...",
@@ -291,28 +423,6 @@
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/0518974f-4377-4836-98ac-7b2d9853a78b_5d9e0516.jpg?itok=maEQhKQJ&v=1798102033"
     },
     {
-      "id": "8ad2649dc985",
-      "title": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
-      "description": "From the dramatic US attacks on Venezuela and Iran to the conviction of Russell Brand and the aggressive rise of AI – the past 12 months have seen a dizzying array of shocking news headlines. To help make sense of it all, the Guardian's editor-in-chief, Katharine Viner, speaks to Nosheen Iqbal...",
-      "link": "https://www.theguardian.com/news/video/2026/dec/24/2026-from-inside-the-newsroom-with-editor-in-chief-katharine-viner",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-24T09:00:03+00:00",
-      "image": "https://i.guim.co.uk/img/media/611c8cd46bfae0402cc608912fc7f4d118810f7d/285_0_1350_1080/master/1350.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c2bbf8f05bec4aafd5f2bf2f0ca862b1"
-    },
-    {
-      "id": "d693aa93a9b9",
-      "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
-      "description": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collectionsWhen the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked into more closely, the university team knew...",
-      "link": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-24T07:00:54+00:00",
-      "image": "https://i.guim.co.uk/img/media/90bdde81ed7ac8c56c50e084e6cbc140428952a3/355_0_3014_2411/master/3014.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3226f0baeec192f31b9d979aab9f5ccd"
-    },
-    {
       "id": "1a1eef63d535",
       "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
       "description": "A Chinese audio platform has blocked Anthropic’s web crawlers after accusing the US artificial intelligence company of aggressively scraping its podcast content, adding to a growing backlash against the Claude developer over its policies on AI research and data use. WavPub said in a statement on...",
@@ -324,17 +434,6 @@
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/6c9d333b-597e-42eb-b091-c911bfbbc221_d9acc0f9.jpg?itok=9KhVSXF7&v=1798080194"
     },
     {
-      "id": "744faee1cfde",
-      "title": "How the Guardian reported 2026 – podcast",
-      "description": "Editor-in-chief Katharine Viner looks back on the year, from AI to Trump to Burnham, and how the Guardian covered it“I absolutely feel more hopeful at the end of the year than I did at the beginning,” says Katharine Viner. “There are some green shoots all over the place that can show us a new...",
-      "link": "https://www.theguardian.com/news/audio/2026/dec/24/how-the-guardian-reported-2026-podcast",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-24T03:00:49+00:00",
-      "image": "https://i.guim.co.uk/img/media/8e2c9d846b7073806fee3302ceac4c7054ee33d4/65_0_3502_2800/master/3502.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2a8627c7a379e7e68aa636a13d1f25d8"
-    },
-    {
       "id": "622875b23677",
       "title": "China’s robotics sector hunts for high-quality data to fuel emerging industry’s growth",
       "description": "China’s robotics industry is racing to secure tens of millions of hours of training data to power an upgrade in the “brains” of its humanoid robots – but the data-hungry sector is still struggling to separate the wheat from the chaff when it comes to video training footage. While analysts are...",
@@ -344,17 +443,6 @@
       "category": "Research",
       "published": "2026-12-24T03:00:16+00:00",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/aaa5d53e-7107-4308-b9ab-d7289a6f5747_4ad7e75e.jpg?itok=amVInw8S&v=1798074728"
-    },
-    {
-      "id": "d081f770ade7",
-      "title": "What is Yotpo and what was accessed? - video",
-      "description": "Millions of online shoppers have been caught up in a data breach involving Yotpo, a software platform many had 'never heard of'. Ikea, Liverpool FC and Kmart Australia are among thousands of companies worldwide that use the third-party platform and allow it to store customer data. Matilda...",
-      "link": "https://www.theguardian.com/global/video/2026/dec/24/what-is-yotpo-and-what-was-accessed-video",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Tools",
-      "published": "2026-12-23T23:40:59+00:00",
-      "image": "https://i.guim.co.uk/img/media/4383b0f58d27b01db4a7a325a4b2acb1e981ab1c/0_410_1080_864/master/1080.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4e2e7a8ca84506c2607186819a4a3c1b"
     },
     {
       "id": "d6a049a6adeb",
@@ -388,28 +476,6 @@
       "category": "Policy",
       "published": "2026-12-23T18:12:10+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800"
-    },
-    {
-      "id": "eadd16e2a17d",
-      "title": "Ben Jennings on AI-enabled hacks at Christmas – cartoon",
-      "description": "Discover and buy more of Ben’s cartoons hereOrder your own print of this cartoon from the Guardian Print ShopBen’s latest book, Drawn to the Chaos, is available to order now Continue reading...",
-      "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/ben-jennings-ai-hacks-christmas-cartoon",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-23T17:56:11+00:00",
-      "image": "https://i.guim.co.uk/img/media/212ef2baae286d5503cf34ae8af41497b27a0b6c/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=1b53cf4dd38c2cce8c8b09eeb1ae0ea0"
-    },
-    {
-      "id": "6eeb0c764df0",
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "description": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictionsChina is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips.China...",
-      "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "source": "The Guardian",
-      "region": "Europe",
-      "category": "Policy",
-      "published": "2026-12-23T17:14:53+00:00",
-      "image": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e8c34557190f420d85b49d9ca1edf47d"
     },
     {
       "id": "7159fac2d307",
@@ -487,72 +553,6 @@
       "category": "Ethics",
       "published": "2026-12-23T12:30:00+00:00",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/257980_Meta_Ray-Ban_Display_AKrales_0220.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "756561a0c5cc",
-      "title": "No human in the loop",
-      "description": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model...",
-      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "source": "The Verge",
-      "region": "North America",
-      "category": "Education",
-      "published": "2026-12-23T12:00:00+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-    },
-    {
-      "id": "a4ff927ec786",
-      "title": "Experimental Parkinson’s therapy built with Alibaba AI model cleared for US clinical trials",
-      "description": "An experimental Parkinson’s disease therapy co-developed by researchers at Hangzhou-based West Lake University and Alibaba Group Holding’s Damo Academy has won US Food and Drug Administration (FDA) approval for first-in-human clinical trials. The drug, named ALC01, was developed using Qiyuan, a...",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "category": "Research",
-      "published": "2026-12-23T11:36:14+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/cd047ade-2bfc-4369-96a5-db020a044e24_ad34a3ea.jpg?itok=GEFU8EUx&v=1798025070"
-    },
-    {
-      "id": "788770a30439",
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "description": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-      "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "source": "WIRED",
-      "region": "North America",
-      "category": "Education",
-      "published": "2026-12-23T10:30:00+00:00",
-      "image": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/master/pass/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg"
-    },
-    {
-      "id": "5af0a42071ba",
-      "title": "Designing assessments that assume AI is present",
-      "description": "Artificial intelligence is no longer approaching the classroom--it is already embedded in it. Students are using generative tools to brainstorm, summarize, translate, draft, and revise.",
-      "link": "https://www.eschoolnews.com/digital-learning/2026/12/23/designing-assessments-that-assume-ai-is-present/",
-      "source": "eSchool News",
-      "region": "North America",
-      "category": "Education",
-      "published": "2026-12-23T10:00:00+00:00",
-      "image": "https://www.eschoolnews.com/files/2026/03/AI-classroom.png"
-    },
-    {
-      "id": "66e59ea03b56",
-      "title": "MiniMax teams up with 4 Chinese chip software firms to boost AI-powered EDA tools",
-      "description": "Chinese artificial intelligence (AI) developer MiniMax has partnered with four leading domestic chip design software companies to apply its AI model capabilities to improving specialised electronic design automation (EDA) tools, as China seeks to overcome computing constraints amid tightening US...",
-      "link": "https://www.scmp.com/tech/tech-trends/article/3379127/minimax-teams-four-chinese-chip-software-firms-boost-ai-powered-eda-tools",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "category": "Tools",
-      "published": "2026-12-23T09:31:02+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/aaa38f37-a1ea-4959-be5a-1b99e67cfc4c_1b29e083.jpg?itok=8yS1wbeF&v=1798018197"
-    },
-    {
-      "id": "92d39ff77019",
-      "title": "Tariff thaw: electric SUVs spearhead Geely’s foray into Canada amid China’s go-global push",
-      "description": "Geely Auto, China’s second-largest carmaker by sales volume, has taken a significant step towards tapping into the Canadian market with its first shipment of 1,000 intelligent electric vehicles, accelerating its go-global push following a trade agreement between Beijing and Ottawa. The company...",
-      "link": "https://www.scmp.com/business/china-business/article/3379086/tariff-thaw-electric-suvs-spearhead-geelys-foray-canada-amid-chinas-go-global-push",
-      "source": "South China Morning Post",
-      "region": "Asia",
-      "category": "Industry",
-      "published": "2026-12-23T07:00:07+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/14f11f82-38f5-46e3-922f-a42bf324f88b_f0cdbe99.jpg?itok=Y56kDeG4&v=1798007269"
     }
   ]
 }
